@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-11-28 11:04 UTC",
+  "generated_at": "2026-11-29 11:12 UTC",
   "funnel": [
     {
       "step": "raw",
       "label": "Records downloaded",
-      "count": 53954
+      "count": 54045
     },
     {
       "step": "unique_uuid",
       "label": "After removing repeated station IDs (pagination overlap)",
-      "count": 53954
+      "count": 54045
     },
     {
       "step": "check_ok",
       "label": "Stream passed the last availability check",
-      "count": 53394
+      "count": 53455
     },
     {
       "step": "has_url",
       "label": "Has a resolved stream URL",
-      "count": 53394
+      "count": 53455
     },
     {
       "step": "https",
       "label": "Stream URL is HTTPS (required on a GitHub Pages site)",
-      "count": 34419
+      "count": 34474
     },
     {
       "step": "dedup_stream",
       "label": "After removing duplicate stream URLs",
-      "count": 34245
+      "count": 34300
     },
     {
       "step": "dedup_name",
       "label": "After removing same name + country duplicates",
-      "count": 32967
+      "count": 33020
     }
   ]
 }
