@@ -35,9 +35,9 @@ jobs:
         run: |
           run_id=$(gh run list --workflow update-stations.yml --status success --limit 1 --json databaseId --jq '.[0].databaseId')
           if [ -n "$run_id" ]; then
-            gh run download "$run_id" --name stations-data --dir data
+            gh run download "$run_id" --name stations-data --dir artifact
             mkdir -p web/public/data
-            cp data/stations.json web/public/data/stations.json
+            cp artifact/stations.json web/public/data/stations.json
           else
             echo "No catalogue artifact found, using the committed copy"
           fi    
