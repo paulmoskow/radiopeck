@@ -198,6 +198,30 @@
   flex: none;
 }
 
+.list__item { position: relative; }
+.list__item--removable .card { padding-right: 52px; }
+
+.remove-btn {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+.remove-btn:hover { background: rgba(58, 49, 72, 0.1); color: var(--ink); }
+
 /* Tablet and small laptops */
 @media (max-width: 1180px) {
   .panel {
@@ -237,3 +261,4 @@
     gap: 12px;
   }
 }
+

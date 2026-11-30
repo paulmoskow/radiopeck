@@ -22,6 +22,7 @@ function renderPanel(overrides: Partial<Props> = {}) {
     onSelect: vi.fn(),
     mode: 'discover',
     onModeChange: vi.fn(),
+    onRemove: vi.fn(),
     ...overrides,
   };
   render(<SearchPanel {...props} />);

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { makeStation } from '../test/makeStation';
-import { pushRecent } from './useRecent';
+import { pushRecent, removeFromRecent  } from './useRecent';
 
 const a = makeStation({ stationuuid: 'a', name: 'A' });
 const b = makeStation({ stationuuid: 'b', name: 'B' });
@@ -26,5 +26,22 @@ describe('pushRecent', () => {
     pushRecent(list, c);
 
     expect(list).toEqual(copy);
+  });
+});
+
+describe('removeFromRecent', () => {
+
+  it('removes only the given station', () => {
+    expect(removeFromRecent([a, b], 'a')).toEqual([b]);
+  });
+
+  it('does not change the input list', () => {
+    const list = [a, b];
+    removeFromRecent(list, 'a');
+    expect(list).toEqual([a, b]);
+  });
+
+  it('returns an equal list when the id is unknown', () => {
+    expect(removeFromRecent([a], 'zzz')).toEqual([a]);
   });
 });

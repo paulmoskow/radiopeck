@@ -138,21 +138,52 @@ describe('App: recently played', () => {
 
     await openRecent();
 
-    const cards = within(screen.getByRole('list')).getAllByRole('button');
-    expect(cards).toHaveLength(2);
-    expect(cards[0]).toHaveTextContent('Jazz FM');
-    expect(cards[1]).toHaveTextContent('Rock Radio');
+    const rows = within(screen.getByRole('list')).getAllByRole('listitem');
+    expect(rows).toHaveLength(2);
+    expect(rows[0]).toHaveTextContent('Jazz FM');
+    expect(rows[1]).toHaveTextContent('Rock Radio');
   });
 
-  it('clears the search when switching to "Recently played"', async () => {
+    it('keeps the search text and searches only the history', async () => {
     render(<App />);
     await playStation(/Jazz FM/);
+    await playStation(/Rock Radio/);
     await userEvent.type(screen.getByLabelText('Search stations'), 'rock');
 
     await openRecent();
 
-    expect(screen.getByLabelText('Search stations')).toHaveValue('');
-    expect(within(screen.getByRole('list')).getByText('Jazz FM')).toBeInTheDocument();
+    expect(screen.getByLabelText('Search stations')).toHaveValue('rock');
+    const list = screen.getByRole('list');
+    expect(within(list).getByText('Rock Radio')).toBeInTheDocument();
+    expect(within(list).queryByText('Jazz FM')).not.toBeInTheDocument();
+    expect(screen.getByText('1 found')).toBeInTheDocument();
+  });
+
+  it('filters the history by country, not the whole catalogue', async () => {
+    render(<App />);
+    await playStation(/Jazz FM/); // France
+    await playStation(/Rock Radio/); // Germany
+
+    await openRecent();
+    await userEvent.selectOptions(screen.getByLabelText('Country'), 'Germany');
+
+    const list = screen.getByRole('list');
+    expect(within(list).getByText('Rock Radio')).toBeInTheDocument();
+    expect(within(list).queryByText('Jazz FM')).not.toBeInTheDocument();
+    // "Berlin Jazz" is German too, but it was never played
+    expect(within(list).queryByText('Berlin Jazz')).not.toBeInTheDocument();
+    expect(screen.getByText('1 found')).toBeInTheDocument();
+  });
+
+  it('shows "No stations found" when no recent station matches the filter', async () => {
+    render(<App />);
+    await playStation(/Jazz FM/);
+
+    await openRecent();
+    await userEvent.type(screen.getByLabelText('Search stations'), 'rock');
+
+    expect(screen.getByText('No stations found')).toBeInTheDocument();
+    expect(screen.queryByRole('list')).not.toBeInTheDocument();
   });
 
   it('returns to the usual list when the clock is clicked again', async () => {
@@ -175,5 +206,47 @@ describe('App: recently played', () => {
     await openRecent();
 
     expect(within(screen.getByRole('list')).getByText('Jazz FM')).toBeInTheDocument();
+  });
+
+  it('removes a station from the history with the × button', async () => {
+    render(<App />);
+    await playStation(/Jazz FM/);
+    await playStation(/Rock Radio/);
+    await openRecent();
+
+    await userEvent.click(
+      screen.getByRole('button', { name: 'Remove Jazz FM from recently played' }),
+    );
+
+    const list = screen.getByRole('list');
+    expect(within(list).queryByText('Jazz FM')).not.toBeInTheDocument();
+    expect(within(list).getByText('Rock Radio')).toBeInTheDocument();
+  });
+
+  it('shows the hint again after the last station is removed', async () => {
+    render(<App />);
+    await playStation(/Jazz FM/);
+    await openRecent();
+
+    await userEvent.click(
+      screen.getByRole('button', { name: 'Remove Jazz FM from recently played' }),
+    );
+
+    expect(screen.getByText('Stations you listen to will appear here')).toBeInTheDocument();
+  });
+
+  it('does not bring a removed station back after the app is opened again', async () => {
+    const first = render(<App />);
+    await playStation(/Jazz FM/);
+    await openRecent();
+    await userEvent.click(
+      screen.getByRole('button', { name: 'Remove Jazz FM from recently played' }),
+    );
+    first.unmount();
+
+    render(<App />);
+    await openRecent();
+
+    expect(screen.getByText('Stations you listen to will appear here')).toBeInTheDocument();
   });
 });

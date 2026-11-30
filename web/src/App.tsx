@@ -10,7 +10,7 @@ const PAGE_SIZE = 50;
 
 function App() {
   const { stations, loading, error } = useStations();
-  const { recent, addRecent } = useRecent();
+  const { recent, addRecent, removeRecent } = useRecent();
   const [query, setQuery] = useState('');
   const [country, setCountry] = useState('');
   const [current, setCurrent] = useState<Station | null>(null);
@@ -93,6 +93,7 @@ function App() {
         stations={shown}
         currentId={current?.stationuuid ?? null}
         onSelect={setCurrent}
+        onRemove={removeRecent}
         mode={mode}
        /* onModeChange={changeMode}*/
         onModeChange={setMode}

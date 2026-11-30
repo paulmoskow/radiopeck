@@ -13,6 +13,7 @@ type SearchPanelProps = {
   stations: Station[];
   currentId: string | null;
   onSelect: (station: Station) => void;
+  onRemove: (stationuuid: string) => void;
   mode: ListMode;
   onModeChange: (mode: ListMode) => void;
 };
@@ -29,6 +30,7 @@ export default function SearchPanel({
   stations,
   currentId,
   onSelect,
+  onRemove,
   mode,
   onModeChange,
 }: SearchPanelProps) {
@@ -130,12 +132,22 @@ export default function SearchPanel({
       ) : (
         <ul className="list">
           {stations.map(s => (
-            <li key={s.stationuuid}>
+            <li key={s.stationuuid} className={recentMode ? 'list__item list__item--removable' : 'list__item'}>
               <StationCard
                 station={s}
                 selected={s.stationuuid === currentId}
                 onSelect={() => onSelect(s)}
               />
+              {recentMode && (
+              <button
+                type="button"
+                className="remove-btn"
+                aria-label={`Remove ${s.name} from recently played`}
+                onClick={() => onRemove(s.stationuuid)}
+              >
+                ×
+              </button>
+            )}
             </li>
           ))}
         </ul>

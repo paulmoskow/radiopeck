@@ -9,6 +9,11 @@ export function pushRecent(list: Station[], station: Station, max = MAX_RECENT):
   return [station, ...others].slice(0, max);
 }
 
+/* Returns new list without removed station */
+export function removeFromRecent(list: Station[], stationuuid: string): Station[] {
+  return list.filter(s => s.stationuuid !== stationuuid);
+}
+
 export default function useRecent() {
   const [recent, setRecent] = useLocalStorage<Station[]>(KEY, []);
 
@@ -16,5 +21,9 @@ export default function useRecent() {
     setRecent(prev => pushRecent(prev, station));
   }
 
-  return { recent, addRecent };
+  function removeRecent(stationuuid: string) {
+    setRecent(prev => removeFromRecent(prev, stationuuid));
+  }
+
+  return { recent, addRecent, removeRecent };
 }
