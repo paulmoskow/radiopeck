@@ -1,0 +1,61 @@
+
+@media (max-width: 960px) and (orientation: landscape) and (max-height: 520px) {
+  :root {
+    --fs-brand: 22px;
+    --fs-hero: 30px;
+    --fs-input: 17px;
+    --fs-select: 15px;
+    --fs-lead: 16px;
+    --fs-small: 14px;
+    --fs-row-title: 16px;
+    --fs-row-meta: 14px;
+    --fs-avatar: 18px;
+    --row-h: 52px;
+    --avatar: 36px;
+  }
+
+  .app {
+    flex-direction: row;
+    gap: 12px;
+    padding: 10px max(12px, env(safe-area-inset-right)) 10px max(12px, env(safe-area-inset-left));
+  }
+
+  .panel {
+    flex: none;
+    gap: 8px;
+    width: min(46%, 380px);
+    padding: 12px;
+    border-radius: 28px;
+    background: var(--panel-bg);
+    box-shadow: var(--shadow-panel);
+  }
+
+  .panel__head { display: flex; }
+
+  .search__input {
+    height: 42px;
+    padding: 0 16px 0 44px;
+    border-radius: 21px;
+  }
+  .search__icon { left: 15px; }
+
+  .select {
+    height: 34px;
+    padding: 0 14px;
+    border-radius: 17px;
+  }
+
+  .list { gap: 8px; padding-bottom: 6px; }
+  .card { gap: 10px; padding: 0 14px 0 8px; }
+
+  .player {
+    --stage-h: clamp(100px, 38dvh, 190px);
+    flex: 1;
+    justify-content: center;
+    gap: 4px;
+    padding: 0;
+    overflow-y: auto; 
+  }
+
+  .volume { gap: 10px; margin-top: 4px; }
+}
