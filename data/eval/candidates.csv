@@ -1,0 +1,833 @@
+query,id,text,relevant
+calm french jazz,48cd9436-c37d-4faf-a415-0a5524b1f8d6,Jazzradio.fr Gospel. Country: France. Language: French.,1
+calm french jazz,43d6de8f-d7f7-4e6d-89e4-23fda9934bff,Jazz. Country: France. Language: French.,1
+calm french jazz,59b5a9af-ebf2-4b79-94a3-65c48dcf7577,Calm Classical. Country: United Arab Emirates. Language: English.,0
+calm french jazz,b94ed118-e332-4618-b94f-61267f974497,Jazz French. Country: France. Language: French.,1
+calm french jazz,acf95e81-6ef5-4e6b-a385-cc2888f9d592,CouleursJAZZ. Country: France. Language: French.,1
+calm french jazz,f07ac32c-4424-4cad-9fc6-79d436a4db9d,Nostalgie Jazz. Country: France. Language: French. Genres: jazz.,1
+calm french jazz,651984cc-6982-434d-b6a0-e866b47a0692,TSFJazz. Country: France. Language: French.,1
+calm french jazz,d84f33bc-61d5-4b9f-9f5e-3a2b0d13fcd2,JAZZ RADIO Blues. Country: France. Language: French.,1
+calm french jazz,a3ae5ba2-da41-4443-8789-a99a3d003b6c,Jazz Lounge. Country: France. Language: French.,1
+calm french jazz,d41453f7-4808-4a96-8507-3eab5e90e20f,SUN Jazz. Country: France. Language: French. Genres: jazz.,1
+calm french jazz,1e78e9b8-f8d1-4364-9085-04ab15677607,Jazz Only Women. Country: France. Language: French.,1
+calm french jazz,323a5037-2173-438c-9e0b-221f1ad87356,Jazz Piano. Country: France. Language: French.,1
+calm french jazz,2e504efc-4ece-4956-84d9-c72e3e640599,Clapas Jazz. Country: France. Language: French.,1
+calm french jazz,c3c356ed-c3bd-42a0-a396-8abf8a51dc1e,Jazz Latin. Country: France. Language: French.,1
+calm french jazz,7c3f0830-a2b8-4f8b-a24d-b0ea95f33122,Jazz Classic. Country: France. Language: French.,1
+calm french jazz,5417b987-40c0-427b-b461-ff9a00c9ba94,Jazz Radio Afro. Country: France. Language: French.,1
+calm french jazz,a04b0aa4-f68a-42f4-96d9-a4f51050ca8a,Jazz Saxo. Country: France. Language: French.,1
+calm french jazz,7e487787-b12d-47c8-8764-158731c05a59,Sunshine Live - Calm Flow by Karmaloft. Country: Germany. Language: German. Genres: ambient.,0
+calm french jazz,9c2ea660-d048-4e88-a7b9-47fd0f5cd93d,Lounge ABC Jazz Chill. Country: France. Language: French.,1
+calm french jazz,da5e3b42-6ab2-42cb-bf77-8040a62ca9ac,"Radio Dacia Calm -Cluj Napoca. Country: Romania. Language: Romanian. Genres: jazz, ambient.",0
+calm french jazz,46a6cf1e-8102-4158-b734-5d4c4aa9fc23,Europa Radio Jazz HD. Country: France. Language: French.,1
+news in Spanish,4bf762a7-cb07-485a-8772-4cab077a5a3c,Emisoras Unidas 89.7. Country: Guatemala. Language: Spanish. Format: news.,1
+news in Spanish,04c6ab03-45e4-4305-931e-663a3d7ad1b0,Radio Hora. Country: Spain. Language: Spanish. Format: news.,1
+news in Spanish,ff9c76ba-17a8-4cf1-b82f-01a15f1f292d,"ladiez. Country: Spain. Language: Spanish. Format: news, talk.",1
+news in Spanish,c32900f7-ab01-4741-a7bd-b7c128d6004a,FM Oyeme. Country: Chile. Language: Spanish. Format: news.,1
+news in Spanish,21dff463-aaad-4b4f-95c3-e5445af5c3d0,CNN Espanol. Country: United States. Language: Spanish.,1
+news in Spanish,d877ef2e-4182-4c19-8a5b-2e043bf66248,La FM Noticias Medellin. Country: Colombia. Language: Spanish. Format: news.,1
+news in Spanish,b2aa99d2-e1f7-4c4a-bd77-74f256463b86,BioBio Chile. Country: Chile. Language: Spanish. Format: news.,1
+news in Spanish,cb52c00c-1f96-4cc9-b571-ea27b8f14168,Rivadavia. Country: Argentina. Language: Spanish. Format: news.,1
+news in Spanish,ddadf65e-6feb-4c17-b705-68f5ec3cf3d3,Cadena SER Canarias. Country: Spain. Language: Spanish. Format: news.,1
+news in Spanish,3d23fd25-562e-4419-9e0a-727fe0ff4637,REPLAY NEWS - Espanol          La radio de informacion cada 5 minutos. Country: Spain. Language: Spanish. Format: news.,1
+news in Spanish,2a1509b8-f8a7-4559-97e8-ee7d2daf0c31,canal 26. Country: Argentina. Language: Spanish. Format: news.,1
+news in Spanish,7bc280e7-ea36-4d2a-9d33-eba7cd1aa7d2,"Accion 97.9 (La Primera En Noticias). Country: United States. Language: Spanish. Format: sports, news, talk.",1
+news in Spanish,ca3ad1f0-cc12-47ac-b1c0-85ad671b3560,copesal. Country: Spain. Format: news.,1
+news in Spanish,69401220-5797-4af0-b7fe-aeb5520c7247,Cadena SER Pontevedra. Country: Spain. Format: news.,1
+news in Spanish,4eecec99-c57a-4c6f-ae4a-931f91012de4,La FM. Country: Colombia. Language: Spanish. Format: news.,1
+news in Spanish,a29da81b-602e-4d1f-b27a-44823d94e1ed,Radio Exitosa. Country: Peru. Language: Spanish. Format: news.,1
+news in Spanish,4db37a19-cb58-4910-a0d6-25388ec8ee3b,AYRE24 RadioNoticias. Country: Spain. Format: news.,1
+news in Spanish,0c77a509-a379-4518-956e-9e2491935876,Rpp noticias. Country: Peru. Language: Spanish.,1
+news in Spanish,320f8ba3-2d7b-422c-af88-09b0b526eca5,Radio RPP Noticias. Country: Peru. Language: Spanish.,1
+news in Spanish,bdb9ac65-d8b9-4900-ae9f-4bb9a726a664,Laser FM. Country: Uruguay. Language: Spanish. Format: news.,1
+news in Spanish,34715bae-8311-433a-8a19-5310e5e566fb,La Clave 103.9. Country: Paraguay. Language: Spanish. Format: news.,1
+news in Spanish,d3301a24-1cae-452c-9b9e-61b97564a02f,Cadena SER Jaen. Country: Spain. Language: Spanish. Format: news.,1
+news in Spanish,c70e692b-c258-11ea-ab49-52543be04c81,ATB RADIO. Language: Spanish. Format: news.,1
+news in Spanish,c588ab77-8b03-430b-922d-0de91b906028,Radio News Posadas 89.5. Country: Argentina. Language: Spanish.,1
+news in Spanish,dbbb89af-2034-4990-9986-e9edc4b3e2ab,COPE Alicante. Country: Spain. Language: Spanish. Format: news.,1
+news in Spanish,831a74b3-70b0-4e53-9c39-850850acaac2,TeleSur. Country: Venezuela. Language: Spanish. Format: news.,1
+news in Spanish,ff553a56-4364-4c03-9fc6-a5df1bdc6be5,ON Radio. Country: Argentina. Language: Spanish. Format: news.,1
+news in Spanish,a73ad6b8-f3d0-4f9a-8e80-ecc4af4034ab,Canal Sur Noticias Andalucia. Country: Spain. Language: Spanish. Format: news.,1
+news in Spanish,f44a1cef-c2b6-4f07-a074-29a406a47241,Radio XQA5. Country: Chile. Language: Spanish. Format: news.,1
+90s dance music Russian,d0a1fdcb-15a7-41a1-aef9-e561d2174e6f,"90RU. Country: Russia. Language: Russian. Genres: dance, pop, oldies.",1
+90s dance music Russian,ff1b5040-7fac-4716-8fba-0149183ab8e7,"#TOP 100 - DJ CHARTS & REMIX RADIO @ TikTok PROMO Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, Moombahton, Reggaeton, HipHop, Funk, Club & Party Radio - & SUMMER TUNES - 2024 / 2025. Country: Germany. Language: English, German. Genres: ambient, dance, electronic, r&b/soul, classical, rock, variety, pop, latin. Decade: 2000s, 2010s, 2020s, 1980s, 1990s. Mood: beach. Brand: promodj.",0
+90s dance music Russian,d3e5f137-0149-4057-bba3-536074de5801,"ЯН.ФМ Диско 90х РФ. Country: Russia. Language: English, Russian. Genres: hip hop. Decade: 1980s, 1990s.",1
+90s dance music Russian,f2418ad5-f2bc-45ee-a0e3-20de31bd7a87,"Radio Record 10's Dance (via Marseille). Country: Russia. Language: Russian. Genres: dance, electronic, pop. Decade: 2010s.",1
+90s dance music Russian,7672310d-4aea-44dd-a79d-dda5768bb9ee,DFM DANCE GOLD 1990s. Country: Russia. Language: Russian. Genres: dance. Decade: 1990s.,1
+90s dance music Russian,e94afa1a-0f96-4a57-8b97-112bb5cd348d,"# Aktuelle HITS - 24H NON-STOP MUSIC - DANCE & DJ MIX RADIO @ TikTok Hits, Ibiza House, Sunset Lounge, Melodic Music, EDM, Deep House, Dance Music, Techno & Hypertechno, Rave Charts, Top 40 Charts, Latin, Reggaeton Music, Moombahton, Urban Hits, HipHop, Party & Clubbing Radio, Trending Chartmusic, R&B, Urban, Mixtape - & LIVE DJ SET. Country: Germany. Language: English, German. Genres: pop, dance, adult contemporary, electronic, ambient, hip hop, latin, folk, r&b/soul. Decade: 2000s, 1990s. Mood: beach.",0
+90s dance music Russian,b282fce0-2462-49da-a9c8-2fef2fa280e6,"radio.DANCE 90s dance music. Country: Netherlands. Language: English. Genres: dance, pop, reggae. Decade: 1990s.",0
+90s dance music Russian,02734cfa-5c5b-46f2-85c6-a5a654be7a24,"#TOP 200 DJ CHARTS - JUST MUSIC - DJ REMIX & CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS @ Festival Melodic House, Melodic Techno. Best 100 Lounge, Mixed Radio Station @ PartyHits / Schlager Remix Top 50. Country: Germany. Language: English, German. Genres: electronic, ambient, dance, schlager, hip hop, adult contemporary, pop, reggae, latin, r&b/soul. Decade: 2000s, 1990s.",0
+90s dance music Russian,6bbbb8a4-71ba-11ea-b1cf-52543be04c81,rockfm.ru rock90s. Country: Russia. Language: Russian.,1
+90s dance music Russian,e6badd2a-4021-41ff-8fe7-ea8c55609c66,"Dance FM Россия. Country: Russia. Language: Russian. Genres: dance, electronic.",1
+90s dance music Russian,1af00889-ad04-4a02-a5f3-a99ccb64a28c,"Music for Life. Country: Romania. Language: Romanian. Genres: electronic, dance. Decade: 1990s.",0
+90s dance music Russian,165eab56-4a14-11e9-a4d7-52543be04c81,"DFM Дискач 90-х. Country: Russia. Language: Russian. Genres: dance, oldies.",1
+90s dance music Russian,1245271a-ae61-4982-a797-a22d6820b3cc,Wow Music. Country: Russia. Language: Russian.,0
+90s dance music Russian,8e8c4a56-755b-4939-a552-977ffd4e4696,9090s Dance. Country: Germany. Language: German.,0
+90s dance music Russian,759c1125-8aa4-4c72-8750-9d883e6e243d,RMF 90s dance. Country: Poland. Language: Polish.,0
+90s dance music Russian,d06c20f1-9ad7-4299-9b8a-96fe5d433861,"90-Е. Country: Russia. Language: Russian. Genres: dance, pop, oldies.",1
+90s dance music Russian,019b7a8c-8c96-4b9c-a2bd-eef78904c03c,"# TOP 40 DEEJAY CHARTS –  CLUB CHARTS NONSTOP - DANCE & DJ MIX RADIO - 24 HOURS NON-STOP MUSIC @ TikTok Hits, Ibiza House, Sunset Lounge, Melodic Music, EDM, Deep House, Dance Music, Techno, Techhouse & Hypertechno, Rave Charts, Top 40 Charts, Latin, Reggaeton Music, Moombahton, Urban Hits, HipHop, Party & Clubbing Radio, Trending Chartmusic, R&B, Urban, Mixtape - & LIVE DJ SET. Country: Germany. Language: English, German. Genres: pop, dance, electronic, ambient, classical, oldies, soundtrack, hip hop, romantic, variety, r&b/soul, rock. Format: local. Decade: 2000s, 1990s. Brand: promodj.",0
+90s dance music Russian,3ef1104f-2563-4aed-b97b-3453d89dc02b,"Retro FM 90's. Country: Latvia. Language: Russian. Genres: dance, oldies, pop, rock.",1
+90s dance music Russian,499f6465-ca83-4ad4-a4cd-18d625281651,"Remember the music FM 96.6. Country: Spain. Language: Catalan, Spanish. Genres: dance, electronic, oldies. Decade: 2000s, 1980s, 1990s.",0
+90s dance music Russian,55a1b26d-60f5-4e16-9228-5a925a8ec14d,Радио хиты 90х. Country: Russia. Language: Russian. Genres: oldies.,1
+90s dance music Russian,5bc44bcd-7481-40e1-b503-bb92b936f4cf,"# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS. Country: Germany. Language: English, German, gsw. Genres: pop, electronic, ambient, dance, reggae, r&b/soul, latin. Format: lifestyle. Decade: 1990s, 2000s, 2010s. Mood: beach.",0
+90s dance music Russian,07f2791f-98e9-4811-a47f-e0fe7833751b,"Club Charts -  DEEJAY & REMIX Radio @ NON-STOP MUSIC, Ibiza House, Sunset Lounge, Melodic Music, EDM, Deep House, Dance Music, Techno & Hypertechno, Rave Charts, Top 40 Charts, Latin, Reggaeton Music, Moombahton, Urban Hits, HipHop, Party & Clubbing Radio, Trending Charts, RnB, 90s, 90er, Eurodance, Urban, DJ Mixtapes. Country: Germany. Language: German. Genres: pop, ambient, dance, electronic, latin, r&b/soul.",0
+90s dance music Russian,b2677a57-44fb-49d6-93ce-24b8b62d4bd5,Discothec 80-90. Country: Russia. Language: Russian. Genres: dance.,1
+90s dance music Russian,7851ac99-ef60-4e83-9dda-d013a54742dd,Pilot Dance. Country: Russia. Language: Russian.,1
+90s dance music Russian,8a9768fa-c4f6-4be3-b449-b87dd9856606,"Eurodance 90's. Country: Russia. Language: English, Russian.",1
+90s dance music Russian,0b25eaf4-8cca-4b09-9f35-5b883cb8fac7,"Компас FM 102,5. Country: Belarus. Language: Russian. Genres: dance. Decade: 1990s.",1
+90s dance music Russian,c000105f-94b9-438c-9c16-8f6e66bab6f2,"90 Hits. Country: Russia. Language: Russian. Genres: dance, pop, oldies.",1
+90s dance music Russian,9a957869-dfa5-4e62-9b5e-974fcda884ed,"Radio OldHit. Country: Russia. Language: English, Russian. Genres: dance, oldies, pop, rock. Decade: 1980s, 1990s.",1
+classical music without talking,7bd49802-0b1f-48cd-8f9b-d98a4d627c0b,CBC Music Pacific. Country: Canada. Genres: classical.,1
+classical music without talking,908be5d3-81c8-4019-a580-3ff21a916332,"24/7 Classical. Country: United States. Language: English. Genres: classical, instrumental.",1
+classical music without talking,3b66464e-5e8a-11e8-b715-52543be04c81,Радио Релакс Музыка без слов (Ukraine).,0
+classical music without talking,a1fbace9-f758-443d-8bca-2dd43c64898a,RadioSimorgh Authentic Iranian music. Country: Iran. Genres: classical.,1
+classical music without talking,c9fbea70-22ed-4f24-952f-fe1d7f713f51,"Tunitemusic. Country: Estonia. Language: English. Genres: ambient, classical, jazz.",1
+classical music without talking,00c9219e-61be-4972-ba96-cfa083cc9ac2,1.fm Otto's Classical music. Country: Switzerland.,1
+classical music without talking,1cedf594-9460-47c9-ad66-1c3bda41901b,Classic FM Video Game Music. Country: United Kingdom. Language: English. Genres: classical.,1
+classical music without talking,329dd2cc-2574-445f-a32e-759e39ba9e71,"EPIC CLASSICAL - Classical Orchestral. Country: Germany. Language: English, German. Genres: oldies, classical.",1
+classical music without talking,dd514cb7-fca6-427a-add8-bcf5892b6c3d,"0R - BACH - CLASSICAL || Classical, Baroque, Orchestra, Piano, Strings, Chamber Music, Solo Instrument, Sacred, Symphonies, Concertos, Melodic, Calm, Relaxing, Instrumental, Elegant. Country: Germany. Language: English, German. Genres: classical, instrumental.",1
+classical music without talking,dbd2c4a6-a321-4b9d-92b8-1dc689e0a20b,"Radio Art - Music for Moms. Country: Greece. Language: English. Genres: classical, ambient.",1
+classical music without talking,b27e8bc3-8c8c-4eb6-a599-810bf9fa04d9,"1st Greek Classical FLAC Radio  Lossless. Country: Greece. Language: English, Greek. Genres: classical.",1
+classical music without talking,d396c819-ee14-4b79-8005-00545f225c6f,Chinese Classical Music Online Radio. Country: China. Language: Chinese. Genres: classical.,1
+classical music without talking,e136c1eb-ceb2-42b3-b9ed-accfa0923329,"Free FM Classical. Country: Spain. Language: English, Spanish. Genres: oldies, classical.",1
+classical music without talking,fa37d468-0ffa-4077-bb83-4f5f0b30f641,Classical 89.7 FM. Country: United States. Language: English. Genres: classical.,1
+classical music without talking,8e0f1ea7-495d-495e-9f49-1a320e2bc5d1,"0R - MOZART - CLASSICAL || Orchestra, Piano, Strings, Chamber, Symphony, Solo Instrument, Elegant, Melodic, Calm, Relaxing, Timeless, Instrumental, Soft, Meditative. Country: Germany. Language: German. Genres: ambient, classical, instrumental, jazz, oldies.",1
+classical music without talking,89d3e08e-d789-4201-9b97-01d20098dd96,Classical Radio - Berlin Philharmonic. Country: United Arab Emirates. Language: English. Genres: classical.,1
+classical music without talking,06e9f634-48b9-4b41-b98d-ad4b3ec3a762,"EPIC Classical - Classical Meditation. Country: Germany. Language: German. Genres: oldies, ambient.",1
+classical music without talking,1f2a68db-b6eb-45d1-b254-d96795adbfbb,Radio Amadeus - Cultura Musical. Country: Argentina. Language: Spanish. Genres: classical.,1
+classical music without talking,4dd2e9f8-4463-4f38-940b-a6b8923f5978,"__KLASSIK__ by rautemusik (rm.fm). Country: Germany. Language: English, German. Genres: oldies, classical.",1
+classical music without talking,da129a94-b3c3-4284-9bb0-c33b6fa27550,Early Music. Country: Germany. Language: German. Genres: classical.,1
+classical music without talking,79839c1c-bfb8-40a4-aed7-f31191cbd015,"0R - PIANO CLASSICAL || Klassik, Solopiano, Elegant, Relax, Calm, Instrumental, Melodic, Soft, Meditation, Romantic, Strings, Timeless, Background, Peaceful. Country: Germany. Language: English, German. Genres: classical, instrumental, jazz, oldies.",1
+classical music without talking,1c8879ae-ed78-49ac-b46c-a73bda6393eb,NTS Radio Sheet Music. Country: United Kingdom. Language: English. Genres: classical.,1
+classical music without talking,40a96319-f1a1-4765-b908-554f7d48e7fb,YourClassical Chamber Music. Country: United States. Language: English.,1
+classical music without talking,c52e6b55-85d2-4fe8-bcbf-68ed86a56138,"0R - BEETHOVEN - CLASSICAL || Classical, Orchestra, Symphony, Piano, Strings, Chamber Music, Concertos, Solo Instrument, Elegant, Relaxing, Timeless, Melodic, Instrumental, Calm, Meditative. Country: Germany. Language: English, German. Genres: classical, ambient, oldies.",1
+classical music without talking,fbdf80cd-cb85-45ea-b028-8a43d794d22b,ARIA Popular Classical Music. Country: United States. Language: English.,1
+classical music without talking,820d9afb-91c1-4c8d-bd93-e858741059b9,Your Classical Chamber Music. Country: United States. Language: English. Genres: classical.,1
+classical music without talking,0f130230-7f5b-4aac-80a5-aac4003855b5,WGUC Cincinnati Classical Music Radio. Country: United States. Language: English.,1
+classical music without talking,e4bb407b-9936-4d36-be5a-32612e7fb7e5,Music Radio Classical. Country: Switzerland. Language: English. Genres: classical. Mood: focus.,1
+classical music without talking,6fd7e355-a3c7-4300-b0e1-94afbab1a264,Miled Music Clasica. Country: Mexico. Language: Spanish. Genres: classical.,1
+classical music without talking,0857be2a-4c33-4f86-910c-0b97e2c83a65,.beautiful recitation. Country: Bahrain. Genres: classical.,1
+что-нибудь спокойное для сна,9cf3ff43-9a76-11ea-aabb-52543be04c81,Relax FM.,1
+что-нибудь спокойное для сна,4e71220b-64e6-45bd-9cba-7d5554a01200,"Radio Relax - Sweet Dreams. Country: Moldova. Genres: pop, alternative.",1
+что-нибудь спокойное для сна,78766053-a2d1-4cd8-9042-7eb8fde7da16,Relax FM для медитации. Country: Russia. Language: Russian.,1
+что-нибудь спокойное для сна,1ac9f2d6-389c-46cf-876e-cb3f450bca86,Спокойное радио. Country: Russia. Language: Russian.,1
+что-нибудь спокойное для сна,15a7162c-45a3-4bde-b864-aa7731c6dd87,Smooth Relax. Country: United Kingdom. Language: English. Genres: ambient.,1
+что-нибудь спокойное для сна,397be0aa-5a58-4a7b-81a3-192bad17f699,Новая Волна - Для Души. Country: Russia. Language: Russian.,0
+что-нибудь спокойное для сна,aee6a837-3481-41be-9ef1-221375f6e263,Relax FM Nature. Country: Russia. Language: Russian.,1
+что-нибудь спокойное для сна,38ba7b0a-9b14-4c05-a074-8602a59a1773,Relax FM Музыка для малышей. Country: Russia. Language: Russian. Format: kids.,1
+что-нибудь спокойное для сна,b08a0c7b-50e7-492c-8383-56c4256bbcbb,Вечеринка для старого. Country: Russia. Language: Russian.,0
+что-нибудь спокойное для сна,56f934e9-a539-475b-b28a-499882f8da0c,"Авторадио для тех, кто в пути. Country: Latvia. Language: Russian. Genres: pop.",0
+что-нибудь спокойное для сна,83cbddac-1ef4-4612-aa5d-25a0aa85a4af,Ночной звонок. Country: Russia. Language: Russian.,0
+что-нибудь спокойное для сна,cea885c0-ffd0-4876-9a52-66787ace0569,Radio Art - Cello for Sleep. Country: Greece. Language: English. Genres: ambient.,1
+что-нибудь спокойное для сна,6c8473df-5917-47d7-b5e1-25f0a923c7b7,CALMRADIO.COM - Sleep Channel. Country: Canada.,1
+что-нибудь спокойное для сна,3f4be720-c996-439f-be3b-cce594ea2852,"0R - MUSIC FOR SLEEP || Sleep, Relax, Calm, Meditation, Nature, Ambient, Soft Music, Piano, Deep Sleep, Peaceful, Chill, Background, Slow, Gentle, Instrumental. Country: Germany. Language: English, German. Genres: ambient, classical, romantic. Format: lifestyle.",1
+что-нибудь спокойное для сна,8ce88be3-e637-4247-8119-ea4f9aac8234,"Polskie Radio dla Ukrainy/Польське Радіо для України. Country: Poland. Language: Ukrainian. Format: news, talk.",0
+что-нибудь спокойное для сна,508de341-4ecf-4cc7-bed0-6571ad5bde39,Positively Sleep Relax -om. Country: United Arab Emirates. Language: English. Genres: ambient.,1
+что-нибудь спокойное для сна,ddd7feb0-dc9f-46b1-b529-a37bd7265176,Relax FM Senti. Country: Lithuania.,1
+что-нибудь спокойное для сна,b828a184-3488-48f2-ab60-38a5e435a9fe,"0R - NATURE RELAX || Nature Sounds, Sleep, Relax, Calm, Forest, Ocean, Rain, Ambient, Meditation, Peaceful, Spa, Yoga, Gentle, Soothing, Background, Sleep. Country: Germany. Language: English, German. Genres: alternative, ambient. Format: lifestyle.",1
+что-нибудь спокойное для сна,a7cfd884-c6c7-4f6b-9590-184febeb3180,Радио Для Взрослых. Country: Germany. Language: German.,0
+что-нибудь спокойное для сна,38aa8e0f-532d-4082-99d2-1c2c25895235,Minatrix.FM: Независимое онлайн-радио и сообщество артистов для публикации музыки.. Country: Ukraine. Language: Ukrainian.,0
+что-нибудь спокойное для сна,3df334e7-9b3a-4d8e-9a60-0d045f5e77ba,Ambiant Sleeping Pill. Country: United States. Language: English.,1
+что-нибудь спокойное для сна,0f2d7c1b-ff6b-448b-9299-873d089fc18d,"Красная Армия. Country: Russia. Language: Russian. Genres: pop, dance.",0
+что-нибудь спокойное для сна,3b66464e-5e8a-11e8-b715-52543be04c81,Радио Релакс Музыка без слов (Ukraine).,0
+новостное радио на русском,c033d342-c0f9-11e9-8502-52543be04c81,Радио Карл. Country: Russia. Language: Russian.,0
+новостное радио на русском,d81a1162-8ede-4950-b6fc-d8073bf350d3,Радио Спутник. Country: Russia. Language: Russian.,0
+новостное радио на русском,ed2e80c5-676b-4c1b-8ded-8989e8db173d,ХИТОВОЕ РАДИО. Country: Russia. Language: Russian.,0
+новостное радио на русском,3c42b93e-de1f-446d-b270-5a79b8e4d5bb,Топ Радио. Country: Russia. Language: Russian.,0
+новостное радио на русском,621ba5b0-8424-48e1-9abd-5ac1135ce59f,Арадио Sputnik А?сны. Country: Georgia.,0
+новостное радио на русском,b6bbe537-fa30-4269-b4aa-f09d3fd58444,БИМ-радио. Country: Russia. Language: Russian.,0
+новостное радио на русском,59a8ea5c-14d0-4fb3-9fdd-9b17856be41c,Межзвёздное радио. Country: Russia. Language: Russian.,0
+новостное радио на русском,3b66464e-5e8a-11e8-b715-52543be04c81,Радио Релакс Музыка без слов (Ukraine).,0
+новостное радио на русском,700c9a09-b765-4c30-b484-f41729ed4afc,Радио 7 Семей. Country: Kazakhstan.,0
+новостное радио на русском,68adb22e-d17a-494e-9b90-2f07109a626e,Радио Крым. Country: Russia. Language: Russian.,0
+новостное радио на русском,9f67f672-0af1-48ec-bbe9-a286c2664c80,Тёмное Радио. Country: Russia. Language: Russian.,0
+новостное радио на русском,28b6841b-21a9-43f3-bfd2-9d95a113374c,Радио Новая Жизнь. Country: Russia. Language: Russian. Format: religion.,0
+новостное радио на русском,c59e8d9c-9a83-11ea-aabb-52543be04c81,Радио Хит FM.,0
+новостное радио на русском,dd7b4ee6-d2dc-4ea4-8800-c7c1ac4bf2d5,Бард-Радио. Country: Russia. Language: Russian.,0
+новостное радио на русском,efe43b43-7a1e-4afa-b418-c223356a5475,Радио АСТВ. Country: Russia. Language: Russian.,0
+новостное радио на русском,8243be7e-db9a-4404-846a-5531ce1549db,Радио Юность. Country: Russia. Language: Russian.,0
+новостное радио на русском,faf8bdda-5653-438e-94a2-e8fdad745661,Радио NS Павлодар. Country: Kazakhstan.,0
+новостное радио на русском,9711667a-1a26-477f-ad8c-1665af0c58a9,Хорошее радио. Country: Russia. Language: Russian.,0
+новостное радио на русском,f87b8140-2d2a-4c17-8555-426051664b60,РЕТРО РАДИО. Country: Russia. Language: Russian.,0
+новостное радио на русском,1ac9f2d6-389c-46cf-876e-cb3f450bca86,Спокойное радио. Country: Russia. Language: Russian.,0
+новостное радио на русском,6097407b-1b53-4909-99bc-bc3e0379ba65,Всесоюзное радио. Country: Russia. Language: Russian.,0
+новостное радио на русском,04bd4230-99f1-43b2-83ba-55995ebf0bfe,Радио333. Country: Russia. Language: Russian.,0
+новостное радио на русском,61f8508a-770e-48c7-9985-206320e55b3a,Радио Москвы. Country: Russia. Language: Russian. Format: news.,1
+новостное радио на русском,270d50a7-cb2b-42df-8967-05ff4756a54c,"Новое радио - Fresh. Country: Belarus. Language: Russian. Genres: dance, pop. Mood: upbeat.",0
+новостное радио на русском,4fc00115-e4af-4cd3-9efa-a4bf2366b357,Новое радио. Country: Belarus. Language: be.,0
+новостное радио на русском,92eed368-8993-408a-ae11-c56099b8b0b6,Ария радио. Country: Russia. Language: Russian.,0
+новостное радио на русском,3a16372f-4850-4c4f-923e-211e40dfe78c,New Life Radio. Country: Russia. Language: Russian.,0
+австралийский джаз,62448837-cbcd-11e8-a54a-52543be04c81,Radio Swiss Jazz. Genres: jazz.,0
+австралийский джаз,c7668dc2-e960-4c5c-831f-22ff1b254dea,get.radio — Джаз (Русский). Country: Russia. Language: Russian. Genres: jazz. Brand: sipout ai.,0
+австралийский джаз,970e27a1-ca89-4e76-9343-96de20702a89,"2MBS Fine Music Sydney AAC 256. Country: Australia. Language: English. Genres: classical, jazz. Place: sydney.",1
+австралийский джаз,065940f3-247f-4f15-a4d3-94ba03171d37,Радио Орфей - Классика джаза. Country: Russia. Language: Russian. Genres: classical. Format: culture.,0
+австралийский джаз,d4b4661d-10aa-4f6d-bd43-a7688cddc70d,BLOCK FM 103.2. Country: Uganda. Genres: jazz.,0
+австралийский джаз,226a2b5b-2145-4291-814e-9b4854ec1a9b,CRO Jazz. Country: Czechia.,0
+австралийский джаз,1b237b6a-9023-44c9-8c53-dfcde1d51dac,Jazz.FM91. Country: Canada.,0
+австралийский джаз,44161d8e-73a9-42f9-b6e6-bf6a31da81c1,ABC Jazz HLS. Country: Australia. Language: English. Genres: jazz. Format: public. Brand: abc.,1
+австралийский джаз,6deae288-2c9a-47ac-9783-5dbb404cab92,"Время Джаза - Радио Monte Carlo. Country: Russia. Language: Russian. Genres: jazz, pop.",0
+австралийский джаз,969f5ec1-b136-4c3c-a199-aedf932c4123,"get.radio — Джаз (Прочие языки). Country: Russia. Language: French, German, Spanish. Genres: jazz. Brand: sipout ai.",0
+австралийский джаз,008647d2-bb5b-4c4e-a552-dcf803313cc8,Радио JAZZ 89.1 256kbps. Country: Russia. Language: Russian. Genres: jazz.,0
+австралийский джаз,87b24f29-39f3-44f1-b22e-b722bfc747c1,City Jazz. Country: Austria. Language: German. Genres: jazz.,0
+австралийский джаз,919b1656-eac2-4817-a721-afea40682cc4,Gizz Radio - Rave. Country: Australia. Language: English. Genres: dance.,0
+австралийский джаз,7b961b39-0ca5-46a8-998d-3f497a80f58e,"ABC Jazz. Country: Australia. Language: English. Genres: blues, jazz. Format: public.",1
+австралийский джаз,2b804410-becb-41a9-a856-a1c9f55b9714,get.radio — Джаз (Английский). Country: Russia. Language: English. Genres: jazz. Brand: sipout ai.,0
+австралийский джаз,079ae7c4-d34d-4ab7-8112-6dc38a788721,"get.radio — Джаз. Country: Russia. Language: English, French, German, Russian, Spanish. Genres: jazz. Brand: sipout ai.",0
+австралийский джаз,2d8719f5-f2d1-4786-aae4-9a10945a2580,get.radio — Джаз (Без вокала). Country: Russia. Language: Russian. Genres: jazz. Brand: sipout ai.,0
+австралийский джаз,93452add-93d6-419f-81cf-9060b0aa0a4f,JazzW3. Country: Austria. Language: German. Genres: jazz.,0
+австралийский джаз,bf7abc5e-1537-4881-b848-1fa57f60c931,"ABC Jazz 20220701. Country: Australia. Language: English. Genres: blues, jazz.",1
+австралийский джаз,0f7b9948-42d5-4246-b30e-a6104baefe53,Smooth Jazz (Радио JAZZ). Country: Russia. Language: Russian.,0
+австралийский джаз,a18fd9d6-dfac-41d4-8b85-2605fa8b2fda,Радио Монте Карло - Время джаза. Country: Russia. Language: Russian. Genres: jazz.,0
+джаз Австралия,969f5ec1-b136-4c3c-a199-aedf932c4123,"get.radio — Джаз (Прочие языки). Country: Russia. Language: French, German, Spanish. Genres: jazz. Brand: sipout ai.",0
+джаз Австралия,f257abd4-9397-4110-b810-c7ca9fb8fbf7,KlaRa Jazz. Country: Estonia. Genres: jazz.,0
+джаз Австралия,87b24f29-39f3-44f1-b22e-b722bfc747c1,City Jazz. Country: Austria. Language: German. Genres: jazz.,0
+джаз Австралия,919b1656-eac2-4817-a721-afea40682cc4,Gizz Radio - Rave. Country: Australia. Language: English. Genres: dance.,0
+джаз Австралия,065940f3-247f-4f15-a4d3-94ba03171d37,Радио Орфей - Классика джаза. Country: Russia. Language: Russian. Genres: classical. Format: culture.,0
+джаз Австралия,1b237b6a-9023-44c9-8c53-dfcde1d51dac,Jazz.FM91. Country: Canada.,0
+джаз Австралия,2843ce53-561c-44d2-84fa-eae66c6c11c4,Musiq3 Jazz RTBF. Country: Belgium.,0
+джаз Австралия,44161d8e-73a9-42f9-b6e6-bf6a31da81c1,ABC Jazz HLS. Country: Australia. Language: English. Genres: jazz. Format: public. Brand: abc.,1
+джаз Австралия,f717dc0b-62c0-4b53-82b2-434cad5f9715,Gizz Radio - Rock. Country: Australia. Language: English.,0
+джаз Австралия,2b804410-becb-41a9-a856-a1c9f55b9714,get.radio — Джаз (Английский). Country: Russia. Language: English. Genres: jazz. Brand: sipout ai.,0
+джаз Австралия,079ae7c4-d34d-4ab7-8112-6dc38a788721,"get.radio — Джаз. Country: Russia. Language: English, French, German, Russian, Spanish. Genres: jazz. Brand: sipout ai.",0
+джаз Австралия,c1592478-63b0-4846-8c9d-50bed7141e77,SomehowJazz. Country: Canada.,0
+джаз Австралия,6deae288-2c9a-47ac-9783-5dbb404cab92,"Время Джаза - Радио Monte Carlo. Country: Russia. Language: Russian. Genres: jazz, pop.",0
+джаз Австралия,2d8719f5-f2d1-4786-aae4-9a10945a2580,get.radio — Джаз (Без вокала). Country: Russia. Language: Russian. Genres: jazz. Brand: sipout ai.,0
+джаз Австралия,db197ac4-8190-45d7-bb30-47a9bb6e990a,ApaBossaJazz. Country: Brazil. Language: Portuguese.,0
+джаз Австралия,c7668dc2-e960-4c5c-831f-22ff1b254dea,get.radio — Джаз (Русский). Country: Russia. Language: Russian. Genres: jazz. Brand: sipout ai.,0
+джаз Австралия,7b961b39-0ca5-46a8-998d-3f497a80f58e,"ABC Jazz. Country: Australia. Language: English. Genres: blues, jazz. Format: public.",1
+джаз Австралия,226a2b5b-2145-4291-814e-9b4854ec1a9b,CRO Jazz. Country: Czechia.,0
+джаз Австралия,0237e547-e8cd-4ca8-9f78-da5c93bf507d,Just Jazz Al Jarreau. Country: United Arab Emirates. Language: English. Genres: jazz.,0
+джаз Австралия,e4f7dac4-db05-446d-9282-d79a56ce7327,Jazz Sakura. Country: Japan.,0
+джаз Австралия,3e5317ba-b9a4-4697-a5bc-ee3b47d57ba9,Tirana Jazz Radio. Country: Albania.,0
+джаз Австралия,bf7abc5e-1537-4881-b848-1fa57f60c931,"ABC Jazz 20220701. Country: Australia. Language: English. Genres: blues, jazz.",1
+джаз Австралия,a18fd9d6-dfac-41d4-8b85-2605fa8b2fda,Радио Монте Карло - Время джаза. Country: Russia. Language: Russian. Genres: jazz.,0
+народная музыка Латинской Америки,99f345a1-022d-4028-99e1-6e06a6231846,101.ru Музыка и песни из советских фильмов. Country: Russia. Language: Russian.,0
+народная музыка Латинской Америки,873b8cc7-045b-4f61-b6c4-b676d68f734a,Radio Rumba Latina. Country: El Salvador.,1
+народная музыка Латинской Америки,0dfcd823-d005-422b-8a58-f589c1530a2c,Народное Радио. Country: Belarus. Language: Russian. Genres: pop.,0
+народная музыка Латинской Америки,fa6fded3-21cc-43cb-a1f2-8bd6a477cab8,Радио Орфей - Симфоническая музыка 256kbps. Country: Russia. Language: Russian. Genres: classical. Format: culture.,0
+народная музыка Латинской Америки,1aaaac5f-cbcf-401f-bc47-7a6dfd1a4bc1,"Radio Skonto Musejie. Country: Latvia. Genres: folk, pop.",0
+народная музыка Латинской Америки,92a8e2b2-0865-4bf4-bb5e-b3126524a779,Radiomv Музыкальный Канал. Country: United States. Language: Russian. Format: religion.,0
+народная музыка Латинской Америки,1f2a68db-b6eb-45d1-b254-d96795adbfbb,Radio Amadeus - Cultura Musical. Country: Argentina. Language: Spanish. Genres: classical.,0
+народная музыка Латинской Америки,fd0488c1-a890-4e5b-be4b-949e47e9e936,The Sound of the Caribbean. Country: Nicaragua. Genres: reggae.,1
+народная музыка Латинской Америки,847e852a-9388-49aa-b24b-4f3852f2ab89,Родные Песни. Country: Russia. Language: Russian.,0
+народная музыка Латинской Америки,681bfa0c-9031-4177-9cd6-4a4073707c22,101.ru World Music - Музыка Востока. Country: Russia. Language: Russian. Genres: world.,0
+народная музыка Латинской Америки,5e03e860-a311-4e7e-b240-6eaaa32771ef,Catedral de la Musica 91.7 FM. Country: Mexico. Language: Spanish. Genres: latin.,1
+народная музыка Латинской Америки,1f92ee31-b9ba-46bb-b669-965e980b58ca,Swing latinos FM. Country: Spain. Language: Spanish.,1
+народная музыка Латинской Америки,fbf48371-5ade-4b8b-ab17-2b961f873475,"Авторадио КиноМузыка. Country: Latvia. Language: Russian. Genres: instrumental, pop, soundtrack.",0
+народная музыка Латинской Америки,bbe2c59a-a45a-4227-844f-69d8e1f0123f,Канал "Музыка без слов" Radio Rusrek Радио Русская Реклама. Country: United States. Language: Russian. Genres: instrumental.,0
+народная музыка Латинской Америки,3b66464e-5e8a-11e8-b715-52543be04c81,Радио Релакс Музыка без слов (Ukraine).,0
+народная музыка Латинской Америки,f509a810-13e6-4d19-bd21-c1bc009678e2,"Musica Urbana Nacional. Country: Peru. Language: Spanish. Genres: hip hop, r&b/soul, latin.",1
+народная музыка Латинской Америки,38ba7b0a-9b14-4c05-a074-8602a59a1773,Relax FM Музыка для малышей. Country: Russia. Language: Russian. Format: kids.,0
+народная музыка Латинской Америки,cb2abc1a-cea0-4e85-81d4-764e158dfbc9,Орфей - Музыка кино. Country: Russia. Language: Russian. Genres: classical.,0
+народная музыка Латинской Америки,0aec8c2f-3c51-4730-880d-ab6dc6f97fb6,"Радио Монте Карло - Bossa Nova. Country: Russia. Language: Russian. Genres: jazz, brazilian, latin.",1
+народная музыка Латинской Америки,80b438a6-537d-468f-b365-1e376289247b,Prensa Latina. Country: Cuba. Genres: classical.,1
+народная музыка Латинской Америки,7a4fef3b-13e8-4ad4-8e2a-c9c02da14ba7,"La Nacion Mas Musica 104.9. Country: Argentina. Language: English, Spanish. Genres: oldies, rock.",0
+народная музыка Латинской Америки,e944fbbc-d647-433f-8443-4678a2355b99,Мои музыкальные острова. Country: Russia. Language: Russian.,0
+народная музыка Латинской Америки,6296b55d-c211-465b-ab46-4c3377c40866,"Радио Орфей - Классика музыкального кроссовера. Country: Russia. Language: Russian. Genres: classical, variety. Format: culture.",0
+народная музыка Латинской Америки,c482e799-0794-42f3-b740-acdbb813f19d,Открытое Слово Инструментальная музыка. Country: Belarus. Language: Russian. Format: religion.,0
+народная музыка Латинской Америки,0399c28b-0d14-451f-8e51-a895f282092a,Радио Орфей - Музыка с участием духовых 256kbps. Country: Russia. Language: Russian. Genres: electronic.,0
+народная музыка Латинской Америки,52ce11f6-b4c2-457c-8d41-989b2d13f501,Радио Орфей - Музыка мюзиклов 256kbps. Country: Russia. Language: Russian. Genres: soundtrack. Format: culture.,0
+народная музыка Латинской Америки,01732082-beee-4659-ae24-d288b1ba49f5,Радио Пилигрим Музыка. Country: Russia. Language: Russian. Format: religion.,0
+народная музыка Латинской Америки,033e75df-b993-4f7a-98cf-c04197a58c4a,"Cовременная зарубежная музыка в стиле House, Trance, Chillout и Lounge. Country: Russia. Language: Russian. Genres: electronic, ambient.",0
+pimba de Portugal,d1c00267-9915-4854-8f28-3e486f1c0591,Cidade FM. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,fc276c08-822a-46aa-b71a-afb9e15f9580,97fm Radio Clube de Pombal. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,34cbb313-3e07-450e-bd58-b8621051d63b,MotivaHit. Country: Spain.,0
+pimba de Portugal,23533638-2a48-44ad-abe3-d7d931fe6232,Orbital. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,07059fbf-b328-4fe6-8808-43fc2ed2e32d,Onda Livre. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,0a5d4c22-8d26-405b-be94-fc5d62d90da5,Radio Pax. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,53beea5d-890e-42c3-9e87-ce515481d478,RFM NOVAS. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,4994acda-5e0d-46fe-9b67-371ea4d19aae,Luz de zambi. Country: Brazil. Language: Portuguese.,0
+pimba de Portugal,b0ece413-19a6-4065-a702-410ca90ba078,Makina Fm. Country: Spain.,0
+pimba de Portugal,94275caf-f435-422f-b466-537c6bef5760,MSFS Radio. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,74e8f4f2-cfa9-460a-a3b2-af8fbbd03373,pp. Country: Spain.,0
+pimba de Portugal,f721aaa0-4ce3-4df1-88ea-7291ee08a1d3,NOITE FM. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,8e35a2a7-3f57-48c6-b625-8da896e5a243,Radio Clube de Mafra. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,56880c5d-ec47-4edf-bebd-21434e372c9c,RTP Mundo. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,cfebf081-ff18-4a32-b053-726b0fcfe64f,RADIOPERMU. Country: Spain.,0
+pimba de Portugal,b3f805aa-0cdb-4003-aaa6-8f628a9b6fe5,Radio RDS. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,282ac845-f97c-401b-a5ba-2e2c2a2e0d15,Antena 3. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,498349e9-dae8-440c-9acb-7045fc687da0,Perfect Kizomba. Country: Spain.,0
+pimba de Portugal,206b4dd9-d3b4-43d5-a775-fcf3a0213289,res fm. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,963165f8-dc1c-4b6f-bdcd-cd833715b7a3,TropiQ. Country: Panama.,0
+pimba de Portugal,856155ee-f434-4a45-9225-391c0e618b8b,RFM. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,c5a178f9-e706-4197-a82c-81c80a4269b7,Posto Emissor do Funchal. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,4c3d781a-16b7-4b9f-ac61-66b54c97f23c,Radio NoAr. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,7b56337d-048b-4545-ba70-704e37cdba7a,GoloFM. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,4f0b7a15-5997-49e1-8a7a-e74dbd0d6c32,Radio Vibe. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,c354aea8-c722-4288-8012-4baf003cb24b,Monsanto. Country: Portugal. Language: Portuguese.,0
+pimba de Portugal,9f766209-a367-4014-ab4c-7f2a4463e6fd,A Radio POP. Country: Spain.,0
+pimba de Portugal,5be9a097-5d3e-443f-9265-32418c20b48d,Portal da Tradicao. Country: Brazil. Language: Portuguese.,0
+pimba de Portugal,a82af1f3-f11f-4465-b810-4bfc761e8a91,Radio Pampa. Country: Brazil. Language: Portuguese.,0
+Радио Эхо Москвы,92eed368-8993-408a-ae11-c56099b8b0b6,Ария радио. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,04bd4230-99f1-43b2-83ba-55995ebf0bfe,Радио333. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,59a8ea5c-14d0-4fb3-9fdd-9b17856be41c,Межзвёздное радио. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,91193ca7-375b-4b1e-a2f2-eacfb2bbc3f0,Радио "МУЗ-ИИ". Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,8243be7e-db9a-4404-846a-5531ce1549db,Радио Юность. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,c59e8d9c-9a83-11ea-aabb-52543be04c81,Радио Хит FM.,0
+Радио Эхо Москвы,3b66464e-5e8a-11e8-b715-52543be04c81,Радио Релакс Музыка без слов (Ukraine).,0
+Радио Эхо Москвы,4fc00115-e4af-4cd3-9efa-a4bf2366b357,Новое радио. Country: Belarus. Language: be.,0
+Радио Эхо Москвы,b6c195a2-da91-484a-85ef-751eafed4693,Радио Могилёв. Country: Belarus. Language: Russian.,0
+Радио Эхо Москвы,6b184db5-4f63-4ec1-9a59-8573675908a2,Эхо online. Country: Russia. Language: Russian. Format: talk.,0
+Радио Эхо Москвы,dd7b4ee6-d2dc-4ea4-8800-c7c1ac4bf2d5,Бард-Радио. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,700c9a09-b765-4c30-b484-f41729ed4afc,Радио 7 Семей. Country: Kazakhstan.,0
+Радио Эхо Москвы,d68ef1ad-2914-11e9-a80b-52543be04c81,Rusradio.,0
+Радио Эхо Москвы,621ba5b0-8424-48e1-9abd-5ac1135ce59f,Арадио Sputnik А?сны. Country: Georgia.,0
+Радио Эхо Москвы,6097407b-1b53-4909-99bc-bc3e0379ba65,Всесоюзное радио. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,faf8bdda-5653-438e-94a2-e8fdad745661,Радио NS Павлодар. Country: Kazakhstan.,0
+Радио Эхо Москвы,efe43b43-7a1e-4afa-b418-c223356a5475,Радио АСТВ. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,ed2e80c5-676b-4c1b-8ded-8989e8db173d,ХИТОВОЕ РАДИО. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,3c42b93e-de1f-446d-b270-5a79b8e4d5bb,Топ Радио. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,9711667a-1a26-477f-ad8c-1665af0c58a9,Хорошее радио. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,dd52a222-6d0f-4cda-8fbf-642c7aedc16b,Радио Монте-Карло омск. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,22a5e05e-8cbe-4e37-8638-1cce4684e8b2,Твоя Москва - Русское Радио. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,61f8508a-770e-48c7-9985-206320e55b3a,Радио Москвы. Country: Russia. Language: Russian. Format: news.,0
+Радио Эхо Москвы,c033d342-c0f9-11e9-8502-52543be04c81,Радио Карл. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,d8bd30ee-e872-42be-ac6d-c346a9d88cc5,ЭХО лОСЕЙ. Country: Russia. Language: Russian.,0
+Радио Эхо Москвы,b6bbe537-fa30-4269-b4aa-f09d3fd58444,БИМ-радио. Country: Russia. Language: Russian.,0
+classic music from Belgium,f0fa586a-d012-4538-ae3c-e02ba47ad3d9,RTBF - Musiq3 Baroque. Country: Belgium. Language: French. Genres: classical.,1
+classic music from Belgium,29bf5c13-7cc4-11e9-aa30-52543be04c81,Musiq3 belge.,0
+classic music from Belgium,0df0cfb3-33a3-447c-8dd4-5e0a2e1edf4e,"De Geluidsfabriek. Country: Belgium. Genres: blues, rock, jazz, pop, r&b/soul, folk.",0
+classic music from Belgium,eb08fd6e-fc21-4c9f-b720-63bea8c7ef0f,Qmusic BE. Country: Belgium. Language: Dutch.,0
+classic music from Belgium,6b2d6960-c77c-41ac-9ea7-6ff236ee9bf8,Qmusic Foute Radio. Country: Belgium. Language: Dutch. Genres: pop.,0
+classic music from Belgium,803423ed-4b05-4c91-a770-a8049450a7e6,"Dmusic. Country: Belgium. Language: Dutch. Genres: dance, pop, electronic, oldies.",0
+classic music from Belgium,95d4b270-315c-4236-8a93-c34ad6f671c5,RGR classic. Country: Belgium. Language: Dutch.,1
+classic music from Belgium,7be6cf34-f482-4ad5-9dc8-9928f2cfe2ed,"Classic 21 80’s Hits. Country: Belgium. Language: French. Genres: pop, rock. Decade: 1980s.",1
+classic music from Belgium,b29a1971-9369-4b82-a0b7-a5115d55712f,Instrumentals Forever. Country: Belgium. Genres: instrumental.,1
+classic music from Belgium,8ee993a7-df42-4579-9284-732155aafdc8,VRT Klara. Country: Belgium. Language: Dutch. Genres: classical.,1
+classic music from Belgium,7bd49802-0b1f-48cd-8f9b-d98a4d627c0b,CBC Music Pacific. Country: Canada. Genres: classical.,0
+classic music from Belgium,da129a94-b3c3-4284-9bb0-c33b6fa27550,Early Music. Country: Germany. Language: German. Genres: classical.,0
+classic music from Belgium,130f37a8-bcba-4d2d-a39d-a1881df1f185,Qmusic. Country: Belgium. Genres: pop.,0
+classic music from Belgium,00c9219e-61be-4972-ba96-cfa083cc9ac2,1.fm Otto's Classical music. Country: Switzerland.,0
+classic music from Belgium,cbdf266f-252e-47da-b9d3-97714e8301b5,La Classica. Country: Belgium. Language: Dutch. Genres: classical.,1
+classic music from Belgium,a1ec55ee-e8fe-416c-9ee3-dc174bb4d186,Q Music Belgie. Country: Belgium. Language: Dutch.,0
+classic music from Belgium,62f008fe-0cc9-4893-9b98-f664918f5e5f,Galaxy Music The Rock Classic. Country: Greece. Language: Greek.,0
+classic music from Belgium,3fabc85a-433f-4fe7-a906-665e08bc6037,RGR Classic Hits. Country: Belgium. Language: Dutch. Genres: oldies.,1
+classic music from Belgium,b982deba-3a6f-4a23-a647-55407b53506e,Nostalgie Belgique Live. Country: Belgium.,0
+classic music from Belgium,364d5674-440e-4b2b-a2fb-a7688a8738a0,"Nostalgie Belgique. Country: Belgium. Genres: chanson, oldies. Place: belgium.",0
+classic music from Belgium,92e4950e-b1e3-4d62-af16-b884105257e2,RTBF Classic 21 - Live. Country: Belgium. Language: French.,1
+classic music from Belgium,63bbf50a-6cb6-41c7-ba9d-d1919cb76514,Q-Music. Country: Belgium. Language: Dutch.,0
+classic music from Belgium,497f7c23-34e9-47a0-abbc-238ab31af3de,"CK Bleu. Country: Belgium. Genres: rock, pop, folk.",0
+classic music from Belgium,b6339a52-b233-4783-b7be-6edb7a171133,Soundtrackfm. Country: Belgium. Language: Dutch. Genres: soundtrack.,0
+classic music from Belgium,053cc818-fc17-41cd-9447-c3f38264dd91,Willy Classix. Country: Belgium. Language: Dutch. Genres: oldies.,0
+classic music from Belgium,60fda078-3595-4fc8-ba90-0fde2e6adca3,Ajoin Music. Country: Belgium. Language: Dutch. Genres: seasonal.,0
+classic music from Belgium,a54eb2a0-bf7a-11e9-8502-52543be04c81,"Classic 21 Blues. Country: Belgium. Genres: oldies, blues.",1
+indie rock from Canada,1677d63b-0986-418b-b3d4-3e436bd40420,Labgate Classic Rock. Country: Canada.,1
+indie rock from Canada,df7bb7ec-788c-4665-99ae-5243c3b24e2d,MIX ROCK METAL RADIO. Country: Canada.,1
+indie rock from Canada,126df4db-66e2-46e0-89a8-b57d62960490,Epic Rock Radio. Country: Canada.,1
+indie rock from Canada,36861318-1e7f-4d9d-8a51-ef553b56f49c,"CKPC ""Lite 92"". Country: Canada. Genres: adult contemporary, rock.",1
+indie rock from Canada,cccfcd65-5d33-4400-973b-5dfc3e91c4fd,Labgate Alternative Rock and Grunge. Country: Canada.,1
+indie rock from Canada,73dc0bbc-fab3-499f-a216-0c2571798455,Epic Rock Radio TorontoCast. Country: Canada.,1
+indie rock from Canada,47346c3a-a0cf-4046-841c-c8c2f6c4fb9a,Labgate Radio Progressive Rock. Country: Canada.,1
+indie rock from Canada,5a495b27-83a3-4459-b53a-1fe98b3c62bd,Labgate Radio Alternative Rock. Country: Canada.,1
+indie rock from Canada,ef5c6c3c-bd1e-404a-b2cf-70e41cbe435c,"Labgate Pop Rock. Country: Canada. Genres: pop, rock.",1
+indie rock from Canada,336f18d8-6a0d-4422-9e70-785648d6c61f,101.9 ROCK. Country: Canada. Language: English. Genres: rock.,1
+indie rock from Canada,70c4f61d-17f6-4b38-8e3c-ae6bc86dd093,Metal Rock Radio. Country: Canada.,1
+indie rock from Canada,b8efc30a-b7fb-4e2b-95c4-03b9439ee42d,iRock24/7. Country: Canada. Language: French. Genres: rock.,1
+indie rock from Canada,339d3591-c1ca-44ec-925d-5ea20802a319,"The Taint. Country: Canada. Genres: metal, rock.",1
+indie rock from Canada,ccc73dad-e625-47ba-810c-2b04a6d103c3,Labgate Radio Prog Rock. Country: Canada. Genres: rock.,1
+indie rock from Canada,80e56153-1af2-43eb-8352-424524f804ed,Indie88. Country: Canada.,1
+indie rock from Canada,018770ce-f7dc-4624-bbf4-32668b4b018d,Stingray ''Classic Rock''. Country: Canada.,1
+indie rock from Canada,4bb9f9bf-013f-49bc-8b1c-8cc050a7ee1a,QCIndie.com. Country: Canada.,1
+indie rock from Canada,6376d5ba-7082-4ccb-9a7f-c4b040428745,"CFJB-FM 95.7 ""Rock 95"" Barrie, ON. Country: Canada.",1
+indie rock from Canada,2bf2755e-af95-4f46-829e-5ca407db16ba,"KracRadio Indie. Country: Canada. Language: English, French. Genres: alternative, rock.",1
+indie rock from Canada,e91c6cd1-491e-47b4-bf0c-599796934c2f,K-Rock 975. Country: Canada. Language: English. Genres: rock.,1
+80s synth pop,66617a79-5235-44d1-b59d-f996eae58a65,Nostalgie 80's. Country: Belgium. Genres: pop.,0
+80s synth pop,dc283171-259f-49d6-91b4-6c10b7b7345a,Super80s. Country: Austria. Language: German. Genres: pop. Decade: 1980s.,1
+80s synth pop,f9718255-6fcc-4ab8-82fa-12e96f827e70,FOREVER 80-POP. Country: Italy. Language: Italian. Genres: pop. Decade: 1980s.,1
+80s synth pop,f4286b45-8e93-11ea-8564-52543be04c81,Radio 10 80's hits.,0
+80s synth pop,d63753bc-0514-4bb4-8559-7be104fa189e,Today FM 80s. Country: Ireland. Language: English. Genres: pop.,1
+80s synth pop,d1d3c9d6-c4d2-4be1-b818-3d482c259a48,80s80s Synthiepop. Country: Germany. Language: German.,1
+80s synth pop,9e729456-8657-4951-85fa-8158a9f91267,"Radio Regenbogen - 80er Pop-Rock. Country: Germany. Language: German. Genres: pop, rock. Decade: 1980s.",1
+80s synth pop,8fddf432-93b5-4cbc-8232-b1e06b874a79,Easy 80s. Country: Greece. Language: Greek. Genres: pop. Decade: 1980s.,1
+80s synth pop,a734def0-0f50-44a3-94bb-0a0002989111,"80s80s Techno. Country: Germany. Language: German. Genres: electronic, pop. Decade: 1980s.",1
+80s synth pop,54c87864-f919-4f49-8f64-70e09bc74c9a,80s80s POP STORIES. Country: Germany. Language: German. Decade: 1980s.,1
+80s synth pop,c4adba09-e8e2-49de-aee3-01bec554e8c0,Radio Synthpop. Country: Peru. Language: Spanish.,1
+80s synth pop,38dba53f-b60a-4dac-bf3a-40c2f5878847,ZFM. Country: Croatia. Language: Croatian. Genres: pop. Decade: 1980s.,1
+80s synth pop,cd4d298b-92f2-4e69-b267-e1ee2366f7e8,"SFM. Country: Canada. Genres: oldies, pop. Decade: 1970s, 1980s, 1990s.",1
+80s synth pop,f769bd51-62fb-4b42-bdf8-2a377c8c3cb7,"80er Pop-Rock. Country: Germany. Language: English. Genres: pop, rock. Decade: 1980s.",1
+80s synth pop,d5080e47-531e-4871-a4c2-bd98ba726311,POP FM 80er. Country: Denmark. Language: Danish. Decade: 1980s.,1
+80s synth pop,4e570d5e-8501-4b55-9030-085e7ee904dc,"Retro. Country: Iceland. Genres: oldies, pop. Decade: 1980s, 1990s.",1
+80s synth pop,e5d79de3-81aa-4ebd-aaed-51861f41552e,"SYNTHWAVE - atomicradio. Country: Germany. Language: English. Genres: ambient, electronic. Decade: 1980s. Mood: focus.",1
+80s synth pop,722e9620-5c47-4139-b4ae-9d3a2ffd2bd5,RIA 897. Country: Singapore. Genres: pop.,0
+80s synth pop,a4dd70ed-9120-43db-95a2-47fc09205fe4,Metro Love 80s. Country: Bulgaria. Language: Bulgarian. Genres: pop.,1
+80s synth pop,7755c785-0461-43bc-a03e-aa29c52c9d4a,radio SAW Synthie Pop. Country: Germany. Language: German.,1
+80s synth pop,cb57164d-ddb9-496a-8dcb-0ebd54c66b85,"Beat Life Panama. Country: Panama. Genres: pop. Decade: 1980s, 1990s.",1
+80s synth pop,2e1501dc-dbb8-47d2-bca6-e848107d22c4,"Radio Turbo21. Country: Cyprus. Genres: pop, rock. Decade: 1980s.",1
+80s synth pop,56e9e4e3-4128-48a0-bcba-445c6f77e29b,NDW. Country: Germany. Language: German. Genres: pop. Decade: 1980s.,1
+80s synth pop,b50fea42-9c22-45c3-a7d5-afc772cab87d,"M80 Radio – Pop. Country: Portugal. Language: Portuguese. Genres: pop. Decade: 1970s, 1980s, 1990s.",1
+80s synth pop,2f6269a1-dee4-4c13-994a-2b10803d5eec,"0R - 80s || 80s Pop, 80s Hits, Synthpop, New Wave, Dance, Disco, Pop Classics, Retro, Teen Pop, Funk, Pop Rock, Chart Hits, 80s Dance, Nostalgic, Hit Songs. Country: Germany. Language: German. Genres: oldies, pop, rock. Format: culture. Decade: 1980s.",1
+80s synth pop,b21037d3-97e4-452c-bf9b-5bdfafd1c61c,Radio 80s80s Maxi. Country: Germany. Language: German. Genres: pop.,1
+50s rock and roll,4fb60a2d-5ff3-46b7-8a15-4bbc6b40e072,"Radio Regenbogen Oldies. Country: Germany. Language: German. Genres: rock, oldies. Decade: 1950s, 1960s, 1970s.",1
+50s rock and roll,46a4caf3-0176-4057-adf4-9739c414fd40,Radio Addictive 50s. Country: Canada.,1
+50s rock and roll,e1e780ae-8b5c-471f-b4ff-98848f7892c9,"HD Radio - Rock & Roll. Country: United States. Language: English. Genres: rock. Decade: 1950s, 1960s.",1
+50s rock and roll,035c4860-9392-4701-8c14-073093d846c4,50s 60s Radio. Country: Germany. Language: German. Genres: oldies.,1
+50s rock and roll,b0400a5b-ffee-46ee-92a9-5bc15040b9db,Radio Hochstift Rock.,0
+50s rock and roll,bb0ab7f4-e1f0-495e-bdba-e57b7a428988,1.fm Back To The 50's. Country: Switzerland.,1
+50s rock and roll,29e6919f-076d-4643-82df-a8bbaa6263a6,Rockin50s Radio. Country: United Kingdom. Language: English.,1
+50s rock and roll,306870cb-cb84-48f5-b4d5-743ecb883725,50. Country: Russia. Language: Russian. Genres: rock.,0
+50s rock and roll,3d6e7471-8a3e-11e9-ad01-52543be04c81,KRAL POP.,0
+50s rock and roll,9d2901ae-c4b5-42f8-9d6d-0f17ba35a65e,Rolling GR. Country: Greece. Language: Greek. Genres: rock.,0
+50s rock and roll,3ef9711b-5b2f-47d1-a0aa-430adc8086f7,"radio firebirds. Country: Germany. Language: English. Genres: rock. Decade: 1950s, 1960s.",1
+50s rock and roll,9627e24c-0601-11e8-ae97-52543be04c81,181.FM - Rock 40 (Rock & Roll). Country: United States. Language: English. Genres: rock. Place: waynesboro.,0
+50s rock and roll,59be48d6-bf7f-4ace-98eb-a7ab48e794dc,"MTSN - The Mammoth. Country: Canada. Genres: rock. Decade: 1950s, 1960s, 1970s, 1980s, 1990s.",1
+50s rock and roll,e89f0e19-c502-4e4c-9958-61c2af1cfb96,"WRAITH VISION. Country: Germany. Language: English. Genres: vocal, oldies, r&b/soul, rock. Decade: 1950s, 1960s.",1
+50s rock and roll,be482484-1caf-4a10-aa00-58d27e4e4758,"Rockarolla Radio. Country: Greece. Language: English, Greek. Genres: rock.",0
+50s rock and roll,af16ec64-8e94-11ea-8564-52543be04c81,Radio 10 Disco Classics.,0
+50s rock and roll,cb76d033-6269-4261-a360-0ef183eca7fd,Rock Antenne - Rock 'n' Roll. Country: Germany. Language: German. Genres: rock.,0
+50s rock and roll,fb5d8d16-ee78-11e8-a471-52543be04c81,"100,5 Das Hitradio.",0
+50s rock and roll,f36b67a6-b7aa-4511-a2fa-53feed51abe2,"- 0 N - Gold on Radio. Country: Germany. Language: German. Genres: r&b/soul, oldies, pop, rock. Decade: 1950s, 1960s.",1
+50s rock and roll,58a4d192-429d-452f-b5a9-0e65250217ce,Love Radio - 50s. Country: United Arab Emirates. Language: English.,1
+50s rock and roll,5f9397f7-5cee-4087-b7b2-7eea8064b4f3,"EL ROCKODROMO de Radio Felicidad: Rock and Roll de los 50s y 60s. Country: Mexico. Language: Spanish. Genres: rock. Decade: 1950s, 1960s. Place: america, cdmx, ciudad de mexico, latinoamerica, mexico city, mexico, norteamerica, valle de mexico. Brand: acir, grupo acir, iheart, moi merino.",1
+50s rock and roll,0efe7505-f1e6-11e9-a96c-52543be04c81,Radio 50/50. Country: France. Language: French.,0
+50s rock and roll,a7315666-ac6a-4ad3-b10e-38d4e4bbac52,Rock n Roll FM. Country: Russia. Language: Russian. Genres: rock.,1
+50s rock and roll,0725d662-7f7b-4363-8c8f-2b35c6916d84,"0nlineradio 50s. Country: Germany. Language: English, German. Genres: rock, oldies, r&b/soul, schlager. Decade: 1950s, 1960s.",1
+50s rock and roll,7df058a7-7640-48bd-99b2-dbd132d3230d,Gleisbergs Rock'nRoll Museum. Country: Germany. Language: German.,0
+50s rock and roll,d4c545ef-a4e5-412a-b141-852c2fe50707,"- 0 N - 50s on Radio. Country: Germany. Language: German. Genres: oldies, rock. Decade: 1950s, 1960s.",1
+рок на русском,536efa28-5a2f-408a-994f-cafc1fa9a33b,Ретроклуб Радио 60-х. Country: Russia. Language: Russian.,1
+рок на русском,f90d34ae-a589-48ba-9b97-2c753bb3554f,Ретроклуб Инструментал. Country: Russia. Language: Russian.,1
+рок на русском,2d547a4d-b9cf-4d46-a421-e2489b4006ab,record rock. Country: Russia. Language: Russian.,1
+рок на русском,987d8d3c-c6e6-45df-be61-5b319d961048,get.radio — Рок (Английский). Country: Russia. Language: English. Genres: rock. Brand: sipout ai.,0
+рок на русском,bc984302-4281-4b4a-943b-09e6b3cd955c,Наше радио. Country: Russia. Language: Russian. Genres: rock.,1
+рок на русском,73f1944c-06d3-4acc-b378-28608056a82f,Русский Рок. Country: Russia. Language: Russian. Genres: rock.,1
+рок на русском,75143b9a-8104-4766-8f3b-c1d4722bf810,Верста. Country: Russia. Language: Russian. Genres: rock.,1
+рок на русском,607f6a32-3fcb-460e-be34-49150753e121,Неслабое. Country: Russia. Language: Russian. Genres: rock.,1
+рок на русском,3ac2b9cc-46f2-42c3-b63f-975da3b70000,RockRadio UA (РокРадіо UA). Country: Ukraine. Language: Ukrainian. Genres: rock.,0
+рок на русском,88e91d7d-d7a2-4a2e-bd5c-8f78fed4cdee,"ГУСЬ.Рок. Country: Russia. Language: Russian. Genres: alternative, rock, metal.",1
+рок на русском,ef17dc85-7a1a-4f0c-ae1a-97d0c4c47927,101.ru ДДТ. Country: Russia. Language: Russian. Genres: rock.,1
+рок на русском,8f5a0564-651e-40cc-9740-a2e98d795d9d,Super Рок. Country: Estonia. Language: Russian. Genres: rock.,1
+рок на русском,61162e50-3b48-452a-b467-349415ec4995,РТС - Радио Београд - Рокенролер. Country: Serbia. Language: Serbian. Genres: rock.,0
+рок на русском,442f0ac5-f8aa-4f3d-a180-3878572ba5cc,Русское Радио: Русский Рок. Country: Russia. Language: Russian. Genres: rock.,1
+рок на русском,34388a75-da1d-4061-b4cb-7e24f392fe22,get.radio — Рок (Русский). Country: Russia. Language: Russian. Genres: rock. Brand: sipout ai.,1
+рок на русском,4cf43e44-e698-400d-8c14-cf4fb84a3e7c,"POPFM Рок. Country: Russia. Language: English, Russian. Genres: rock.",1
+рок на русском,52d72c59-1aa2-4305-b202-7944ec810ff4,get.radio — Рок (Без вокала). Country: Russia. Language: Russian. Genres: rock. Brand: sipout ai.,1
+рок на русском,57c25346-e395-4673-af3d-f4ac91de12fd,"Russian Rock - РУССКИЙ РОК - AMG Radio. Country: Russia. Language: Russian. Genres: rock, pop.",1
+рок на русском,72f646a8-6a48-4d7c-995c-72ee7c0c891d,Рок ФМ 95.2. Country: Russia. Language: Russian.,1
+рок на русском,523d2136-5956-45a6-a3ea-595c0a915164,"Рок-Атака. Country: Russia. Language: Russian. Genres: metal, rock, folk.",1
+рок на русском,fbacdb66-3f71-11e9-aa55-52543be04c81,"Роксана радиосы. Country: Russia. Language: tt. Genres: folk, pop. Format: news, talk.",0
+рок на русском,d77f6840-c691-423f-87aa-5081e6cfb76d,Рок Волна. Country: Russia. Language: Russian. Genres: rock.,1
+music for coding,9369ae3c-5bab-11e9-a622-52543be04c81,"HappyHardcore.com. Genres: dance, electronic, rock. Mood: upbeat.",1
+music for coding,5c65a23c-5274-44b6-8735-31cabd738949,GameOver Music Radio. Country: Spain.,0
+music for coding,2ce54668-bb2c-4361-ab49-c54a6672d30e,"__SHREDDED__ by RauteMusik (rm.fm). Country: Germany. Language: German. Genres: rock, metal.",0
+music for coding,1245271a-ae61-4982-a797-a22d6820b3cc,Wow Music. Country: Russia. Language: Russian.,0
+music for coding,130f37a8-bcba-4d2d-a39d-a1881df1f185,Qmusic. Country: Belgium. Genres: pop.,0
+music for coding,60ede1ca-d7fa-4a36-a047-aec873b9be41,"freeCodeCamp Code Radio. Country: Canada. Language: English. Genres: ambient, instrumental. Mood: focus.",1
+music for coding,d8fab54a-c787-4c3a-9ef5-8dbf8cacd79d,ilovemusic. Language: German.,0
+music for coding,9e19c531-25ae-4b7d-b9db-b9003659ac20,"Melodies For Your Soul. Country: United States. Language: English. Genres: electronic, ambient. Mood: beach.",1
+music for coding,70129728-d58b-4d44-beb9-e6362a9e8b43,Easy Music Plus. Country: Canada.,0
+music for coding,c34f97eb-de1b-4164-9344-b9f0a4f9ac91,COLOR Music Radio. Country: Czechia.,0
+music for coding,8f623986-3aa6-4d53-b786-e453d7c052ba,TNE Music Radio. Country: Uganda.,0
+music for coding,3fbec883-8a1c-4a58-b4ba-5200f4264209,Our Music Hub Spain. Country: Spain.,0
+music for coding,d81cba95-90cb-493c-b921-133ab74daa0f,Rak Musica. Country: Israel.,0
+music for coding,0e14eb3e-a217-421a-ba6a-133bf5c3f95b,"Radio Art - Guitar for Sleep. Country: Greece. Language: English. Genres: instrumental, ambient.",1
+music for coding,7b7b87ce-eeab-439a-91aa-7e37597a0ed0,Music-ToraVeZimra. Country: Israel.,0
+music for coding,e05592ac-2bbd-431f-8c52-c7aced93a0d7,24/7 Cotinuous Music. Country: Sweden.,0
+music for coding,a54c1259-a91f-4983-a7b8-7d100e795878,RadioSEGA (MP3 LQ). Country: Canada. Genres: soundtrack.,0
+music for coding,0b544393-c77d-49a1-aade-3b6e8044c059,LTR FM Radio Music. Country: Malaysia.,0
+music for coding,610ed6e4-a1b7-4e0a-b786-cf4896e9ad6e,Bo?s Cool Music Radio. Country: Spain.,0
+music for coding,810c8f16-fc17-4eab-a8ef-908f280eb26a,"__HARDER__ by rautemusik (rm.fm). Country: Germany. Language: English, German. Genres: dance, electronic, rock.",0
+music for coding,6f6c6229-20fa-47b9-b88c-3a8fcf81df17,Maximusic Radio. Country: Spain.,0
+music for coding,fa4701b9-034f-45c3-8be2-789bf2dd95cb,AI Playlist Radio. Country: Sweden.,0
+music for coding,28ac25af-9977-4972-b30c-2b66a145edaf,"Sprawl FM - CODE | IDM, Braindance, Bleep Techno, Grime. Country: United States. Language: English. Genres: electronic, hip hop.",0
+music for coding,b9fad3b3-f66e-4ede-84e5-0d4641aabb66,"__HAPPY HARDCORE__ by rautemusik (rm.fm). Country: Germany. Language: English, German. Genres: rock, electronic.",1
+music for coding,0bca37e5-153c-40fa-a26f-b52d46523b72,Otaku Music Radio. Country: Japan.,0
+music for coding,90c96d5f-8c72-49fb-8f47-3c07cb636264,MILCpod. Country: Japan. Language: Japanese. Genres: soundtrack.,0
+music for coding,8db26ee7-3de4-4cc4-b119-d710e0f0c046,Radio fouedb Music. Country: Tunisia.,0
+music for coding,abe91051-8679-43cf-b93a-60f5ce6e0fdc,RadioSEGA (Opus LQ). Country: Canada. Genres: soundtrack.,0
+music for coding,27b71de7-0735-47c3-8176-6f58a1042928,musicForProgramming();. Country: United States. Language: English.,0
+music for studying,c34f97eb-de1b-4164-9344-b9f0a4f9ac91,COLOR Music Radio. Country: Czechia.,0
+music for studying,8ca65919-e8ec-4a7f-b95c-51f3a8f7506c,"N/A. Country: United States. Language: English. Genres: alternative, jazz, rock. Format: campus.",0
+music for studying,8db26ee7-3de4-4cc4-b119-d710e0f0c046,Radio fouedb Music. Country: Tunisia.,0
+music for studying,266faf13-d9de-4592-b8fe-fdc7b739f87b,????? 94.2. Country: Greece. Language: Greek. Genres: rock. Format: campus.,0
+music for studying,b29a1971-9369-4b82-a0b7-a5115d55712f,Instrumentals Forever. Country: Belgium. Genres: instrumental.,1
+music for studying,c9fbea70-22ed-4f24-952f-fe1d7f713f51,"Tunitemusic. Country: Estonia. Language: English. Genres: ambient, classical, jazz.",1
+music for studying,3a60b563-a65d-4cec-a9bf-e74ac94042a1,"WeRave Music Radio 02 - Study and Chillout. Country: United States. Language: English. Genres: ambient, electronic, dance, alternative. Mood: focus.",1
+music for studying,8f623986-3aa6-4d53-b786-e453d7c052ba,TNE Music Radio. Country: Uganda.,0
+music for studying,3fbec883-8a1c-4a58-b4ba-5200f4264209,Our Music Hub Spain. Country: Spain.,0
+music for studying,0bca37e5-153c-40fa-a26f-b52d46523b72,Otaku Music Radio. Country: Japan.,0
+music for studying,d81cba95-90cb-493c-b921-133ab74daa0f,Rak Musica. Country: Israel.,0
+music for studying,0e14eb3e-a217-421a-ba6a-133bf5c3f95b,"Radio Art - Guitar for Sleep. Country: Greece. Language: English. Genres: instrumental, ambient.",1
+music for studying,0ea5c74b-3d4c-4d4d-aea9-d63e4a7019ee,"__STUDY__ by rautemusik (rm.fm). Country: Germany. Language: English, German. Genres: oldies, ambient, pop. Format: campus. Mood: focus.",1
+music for studying,610ed6e4-a1b7-4e0a-b786-cf4896e9ad6e,Bo?s Cool Music Radio. Country: Spain.,0
+music for studying,f8ba223e-a674-4c7a-ac99-787dfe36ca02,"LISZT by Epic Piano. Country: Germany. Language: English, German. Genres: oldies, classical, instrumental, jazz.",1
+music for studying,d8fab54a-c787-4c3a-9ef5-8dbf8cacd79d,ilovemusic. Language: German.,0
+music for studying,dbd2c4a6-a321-4b9d-92b8-1dc689e0a20b,"Radio Art - Music for Moms. Country: Greece. Language: English. Genres: classical, ambient.",1
+music for studying,5c65a23c-5274-44b6-8735-31cabd738949,GameOver Music Radio. Country: Spain.,0
+music for studying,3f4be720-c996-439f-be3b-cce594ea2852,"0R - MUSIC FOR SLEEP || Sleep, Relax, Calm, Meditation, Nature, Ambient, Soft Music, Piano, Deep Sleep, Peaceful, Chill, Background, Slow, Gentle, Instrumental. Country: Germany. Language: English, German. Genres: ambient, classical, romantic. Format: lifestyle.",1
+music for studying,70129728-d58b-4d44-beb9-e6362a9e8b43,Easy Music Plus. Country: Canada.,0
+music for studying,1ca62b19-44b3-405f-b455-b1de5854e098,"Relax Instrumental. Country: Estonia. Language: et. Genres: ambient, instrumental, jazz.",1
+music for studying,6f6c6229-20fa-47b9-b88c-3a8fcf81df17,Maximusic Radio. Country: Spain.,0
+music for studying,0b544393-c77d-49a1-aade-3b6e8044c059,LTR FM Radio Music. Country: Malaysia.,0
+music for studying,6f99e607-70ca-42c0-96d0-acdf3100ef98,LA GRANDE MUSIQUE pour travailler et etudier. Country: France. Language: French.,0
+music for studying,e05592ac-2bbd-431f-8c52-c7aced93a0d7,24/7 Cotinuous Music. Country: Sweden.,0
+music for studying,0531d2b6-d012-4f28-ab44-0f5a0b14ef18,Music Radio Focus Study. Country: France. Language: French. Format: ai-generated.,1
+music for studying,7b7b87ce-eeab-439a-91aa-7e37597a0ed0,Music-ToraVeZimra. Country: Israel.,0
+music for studying,791c5785-c2d6-4a44-83d2-6217f23f7d8f,"Instrumentals Forever [AAC 64 kbit]. Country: Belgium. Genres: ambient, instrumental.",1
+music for studying,da129a94-b3c3-4284-9bb0-c33b6fa27550,Early Music. Country: Germany. Language: German. Genres: classical.,1
+music for studying,130f37a8-bcba-4d2d-a39d-a1881df1f185,Qmusic. Country: Belgium. Genres: pop.,0
+workout electronic,b2bff4db-f19b-4c0f-ae57-8029a6aaf822,Rellim's Realm. Genres: electronic.,1
+workout electronic,540955c9-c17e-4f0e-a984-5228d2705c43,Naxi Fitness. Country: Serbia. Language: Serbian. Genres: electronic.,1
+workout electronic,71bb5475-1805-4ab3-bd21-f990400f27d7,BeatsRadio. Country: Canada. Genres: electronic.,1
+workout electronic,00cccb9f-39a4-4f98-a830-78b7a1363f66,"Radio. Country: Spain. Genres: electronic, rock.",1
+workout electronic,58e20684-0423-4e53-a68a-cfffc24137f4,WorkoutTime. Country: United States. Language: English. Mood: workout.,0
+workout electronic,7c94aa65-0c2e-42fd-a3a5-7366c0e1bfb7,SKYLINE RADIO ELECTRONIC MUSIC. Country: Spain.,1
+workout electronic,9e286b3c-5185-11e9-a4d7-52543be04c81,Sub FM. Genres: electronic.,1
+workout electronic,af433211-fb06-43a3-b6de-a5dc1577633b,"Radio S Gym. Country: Serbia. Language: English, Serbian. Genres: folk, electronic, pop, rock, r&b/soul. Mood: workout, upbeat.",1
+workout electronic,ebdaeaf7-bbcf-4136-bb44-0c644d0c7d69,">> *TOP 100 CHARTS* <<  || Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Punk, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Singer-Songwriter, Party, Top 40, Hits, Charts, Oldies, 80s, 90s, 2000s, 2010s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax, Study, Driving, Festival, Summer. Country: Germany. Language: English, German, nds. Genres: adult contemporary, oldies, pop, dance, electronic.",1
+workout electronic,d9912fbe-d647-46ca-a702-68007d754b2b,"DOPEPHONK - atomicradio. Country: Germany. Language: English. Genres: hip hop, electronic. Mood: workout.",1
+workout electronic,80cd84ee-6886-4748-a31a-bf346c92147f,Radio Record - Workout. Country: Russia. Language: English.,0
+workout electronic,cd791756-9bf1-4408-ac9c-c64c09cbd457,"Radio Company Fitness. Country: Italy. Language: Italian. Genres: electronic, pop.",1
+workout electronic,d06dd5cb-97f4-48f6-8146-ec89e7b94cc0,"-- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax. Country: Germany. Language: English, German. Genres: pop, ambient, electronic, dance, rock. Format: lifestyle.",1
+workout electronic,2a9e6aa2-20bc-4037-bd30-9990d88bd4aa,Workout Time. Country: US Minor Outlying Islands. Language: English. Genres: electronic. Mood: workout.,1
+workout electronic,8dc4bb10-1cac-11e8-a334-52543be04c81,Goanight. Genres: electronic.,1
+workout electronic,13051cc6-1678-482d-82a1-f7b8bef45d42,Positively Running -om. Country: United Arab Emirates. Language: English. Genres: electronic. Format: sports. Mood: workout.,1
+workout electronic,ffdc8ab3-c579-417e-a60f-af54f69d4738,Electro Vibez. Country: United States. Language: English.,0
+workout electronic,c01d6ea8-e039-4973-8971-19419be39b0d,Radios 100FM - 100% Workout. Country: Israel. Mood: workout.,0
+workout electronic,0bfc545c-1927-4402-aee1-b7128d4ea161,LOS 40 DANCE. Country: Spain. Genres: electronic.,1
+workout electronic,66a76cea-a1b0-48ca-9fc5-7ca6a46b5c41,NRJ Electro Fitness. Country: France. Language: French. Genres: electronic. Format: sports. Brand: nrj.,1
+workout electronic,00423669-ab38-4227-870f-bf34a8b9ea0c,EDM RADIO. Country: Spain. Genres: electronic.,1
+workout electronic,c78faec6-4e12-4d0e-9e70-9c0211a576c2,Bollywood Workout. Country: India. Language: Hindi.,0
+workout electronic,a70bbb7d-c1db-4eef-815f-889c541c438d,electroswingthing. Country: Germany. Language: English. Genres: electronic.,1
+workout electronic,38a3142f-a0d6-45b4-9f6e-7b94be0b59a1,"WCGD ""Energy 90.5"" Edgar, Nebraska. Country: United States. Language: English. Genres: electronic.",1
+workout electronic,31854302-9f36-4697-a4e8-ffd66d4e1487,"Technolovers  ELECTRO. Country: Germany. Language: English, German. Genres: dance, electronic.",1
+workout electronic,3b3e684e-252b-4623-86c8-4113935159f8,Europa 2 - Fitness. Country: Slovakia. Language: Slovak. Mood: workout.,0
+workout electronic,c3ad551a-ad3a-4d25-a3c6-ba95897f8a77,Positively Relaxing Workout -om. Country: United Arab Emirates. Language: English. Genres: ambient.,0
+irish folk,ac295a4e-b2f4-11ea-993a-52543be04c81,Alpenpower. Genres: folk.,0
+irish folk,33f01714-75d1-43c7-bf21-f373e9dcd0ed,iRadio. Country: Ireland. Language: English. Genres: pop.,0
+irish folk,ba3115af-e5a8-4b36-afdd-8fc5d9d1ef02,Christmas FM Classics. Country: Ireland. Language: English.,0
+irish folk,a33493fc-77b0-4d92-9bf7-756e20ef98d7,Bob fm. Country: Ireland. Language: English.,0
+irish folk,f3d6ed6f-bdd3-42bf-b4a6-6db8eadd5bc0,Radio Nova 100. Country: Ireland. Language: English. Genres: rock.,0
+irish folk,cffba3c2-ad5b-42de-9f7e-b25fead272f7,Bula FM. Country: Fiji. Language: fj. Genres: folk.,0
+irish folk,9ed43144-610d-4ff0-9477-ccc5dabfd09f,Hitz Funky Radio. Country: Spain. Genres: folk.,0
+irish folk,d230739e-7e24-4537-98e1-a291a1b25c57,Peru Folk radio. Country: Peru. Language: Spanish.,0
+irish folk,eac52cfb-6410-4a41-b2ea-49ac5e76ed78,Radio Kreiz Breizh. Country: France. Language: br. Genres: folk.,0
+irish folk,6e5eaddc-0afa-4e20-817d-3802475d7c07,Ugur Ozturk. Country: Turkmenistan. Genres: folk.,0
+irish folk,8ea007b1-157d-4972-a967-ffcb4baa61c7,RTE lyric fm. Country: Ireland. Language: English. Genres: classical.,0
+irish folk,7d334f43-30b8-49e3-9a7a-6db9fdd97eec,Radio Folk. Country: Slovakia. Language: Slovak.,0
+irish folk,aa92d0d1-fce2-4897-9211-0a10fd879471,Radio Siamsa. Country: Ireland. Language: English. Genres: folk.,1
+irish folk,e90516a7-224c-4a3e-85c9-96fd15657698,Folk Radio. Country: Poland. Language: Polish.,0
+irish folk,497f7c23-34e9-47a0-abbc-238ab31af3de,"CK Bleu. Country: Belgium. Genres: rock, pop, folk.",0
+irish folk,bd494cc3-37dc-41b4-9e24-2a7035c359a6,Serra. Country: Greece. Language: Greek. Genres: folk.,0
+irish folk,6cd3e750-4369-484f-81c9-f74f10c942f3,Ireland's Love Radio. Country: Ireland. Language: English.,0
+irish folk,96159d2f-0601-11e8-ae97-52543be04c81,Highland Radio. Country: Ireland. Language: English. Genres: variety.,0
+irish folk,48a89d98-319d-4643-b02a-420839e89ac8,Onic Rock. Country: Ireland. Language: English. Genres: rock.,0
+irish folk,c1f049d4-fcf9-4ad4-a3fa-94db51ac27d3,?????. Country: Greece. Language: Greek. Genres: folk.,0
+irish folk,5fb2096b-37b3-4c9d-960c-b28515b7b3c8,TradCan. Country: Belgium. Genres: folk.,0
+irish folk,f58fd940-4c0f-46bc-a512-bdba20e8327c,NRK Folkemusikk. Country: Norway. Language: Norwegian.,0
+irish folk,ec344ab6-fe5b-4c17-8a98-bee12d5ba987,Jack folk radio. Country: Serbia. Language: Serbian.,0
+irish folk,213c4d3a-8b38-404b-81de-5b5f1e726a25,Radio Folclor. Country: Romania. Language: Romanian. Genres: folk.,0
+irish folk,8000881a-f8c6-471b-9429-425e0fe52d9d,"Italiana FM. Country: Spain. Genres: oldies, folk.",0
+irish folk,ee53da76-a422-4c66-97bf-cb2965e86967,??????? 94.5. Country: Greece. Language: Greek. Genres: folk.,0
+irish folk,910bd8e6-bc79-4a1f-856a-c8b9f66beb49,??????? 92.4. Country: Greece. Language: Greek. Genres: folk.,0
+irish folk,ef0ea01b-29e9-4c88-b9a8-3ba0c6a776fd,Radio - Melodie. Language: German. Genres: folk.,0
+irish folk,cb8ab74f-3d80-4296-bdd5-e9c70993007f,Birdhill Radio. Country: Ireland. Language: English.,0
+irish folk,b75b0946-9f42-4c9d-bff2-ea13f9141356,Cork's RedFM. Country: Ireland. Language: English. Genres: pop.,0
+musica latina para bailar,39f1d2f1-524c-43c0-a3a0-0621f6a8a0b6,"PA BAILAR: Banda y grupera para la fiesta. Country: Mexico. Language: Spanish. Genres: latin, oldies. Format: local. Place: america, cdmx, ciudad de mexico, latinoamerica, mexico city, mexico, norteamerica, valle de mexico. Brand: acir, grupo acir, iheart, la comadre, moi merino.",1
+musica latina para bailar,1f92ee31-b9ba-46bb-b669-965e980b58ca,Swing latinos FM. Country: Spain. Language: Spanish.,1
+musica latina para bailar,42d15c51-9299-4866-a39f-0a67b09a94b4,Radijo Musikii. Country: Lithuania.,0
+musica latina para bailar,beb44633-1faa-48b3-b604-aead0e25df25,Flamenco Barcelona. Country: Spain. Genres: latin.,1
+musica latina para bailar,d1764857-316b-40d7-a4f1-39dbd744175a,Radio Festa. Country: Spain. Genres: latin.,1
+musica latina para bailar,0b7755a2-fc2b-4cc0-beff-f0af12b6b3c5,"PIANO LANDSCAPES: Musica instrumental para relajarte. Country: Mexico. Language: Spanish. Genres: instrumental, ambient. Place: america, cdmx, ciudad de mexico, latinoamerica, mexico city, mexico, norteamerica, valle de mexico. Brand: acir, grupo acir, iheart, moi merino.",1
+musica latina para bailar,80b438a6-537d-468f-b365-1e376289247b,Prensa Latina. Country: Cuba. Genres: classical.,1
+musica latina para bailar,0e1bbddb-e14d-47da-98e3-3a3d9d5bffeb,Radyo Natin Paracale. Country: Philippines.,0
+musica latina para bailar,9656fff3-b36b-49b4-8666-a9c62de8bcf0,Radio Parasi. Country: Nepal. Language: Nepali.,0
+musica latina para bailar,a2181634-3e59-4786-ab0e-2f72f9ed2d3f,LATINA FM CANARIAS. Country: Spain.,1
+musica latina para bailar,873b8cc7-045b-4f61-b6c4-b676d68f734a,Radio Rumba Latina. Country: El Salvador.,1
+musica latina para bailar,369cf476-322a-4abf-b14f-7baeced66a1a,PARA TI FM. Country: Chile. Language: Spanish.,0
+musica latina para bailar,3edeabd9-3518-4326-9140-84c13c2d4436,"Voltaje. Country: Spain. Genres: latin, pop.",1
+musica latina para bailar,728789a2-8938-4c40-890e-768208376fc0,a PARA. Country: Turkiye. Language: Turkish.,0
+musica latina para bailar,1f83436a-d4f4-417d-ad2f-fd76c0ad7eb8,"Musica para ver llover. Country: Ecuador. Language: Spanish. Genres: romantic, latin.",1
+musica latina para bailar,716744b9-ef55-4d52-992f-b6321da46c42,Salsa Pal Mundo. Country: Puerto Rico. Genres: latin.,1
+musica latina para bailar,f522ee54-34f3-49fd-91c3-5498273f205b,Radio 100% Latina. Country: Israel.,1
+musica latina para bailar,fcd9b95f-d871-46dd-bb9c-eb124a3124f5,GO Radio. Country: Paraguay. Language: Spanish.,0
+musica latina para bailar,9665e2d2-dac8-4d15-a583-4957032ca046,Lola FM Dance. Country: Spain.,0
+musica latina para bailar,658957bb-fbb6-4bda-8f1e-33747f0fae45,"AItocha Radio - Pop & Latin (AI music). Country: United States. Language: English. Genres: latin, pop, dance. Format: ai-generated.",1
+musica latina para bailar,c87754fd-97cb-4d74-b750-149b63043682,Loca Dance. Country: Spain.,0
+musica latina para bailar,f73f8d48-c284-4216-9f38-c38324378629,Paradise 101.6. Country: Greece. Language: Greek.,0
+musica latina para bailar,953ba029-497b-4869-b5ae-d7c72635c3ef,"Corazon do Latino - Radio latina 24h Sao Paulo. Country: Brazil. Language: Portuguese, Spanish. Genres: latin, folk. Place: bolivia, colombia, paraguay, peru, sao paulo, venezuela.",1
+musica latina para bailar,4fb6b26a-8bcc-464b-87cc-e4c4d7dafdbc,Unika FM. Country: Spain. Genres: dance.,0
+musica latina para bailar,ce0a1889-569b-422f-accb-d33a4744f83b,RADIO LATINA. Country: Italy. Language: Italian.,1
+radio allemande,0a57abf8-161e-42e2-b134-8bdb5da8eb3f,Radio amR. Country: Germany. Language: German.,1
+radio allemande,ed4b6b4c-f0b3-4db2-a023-0a7744878c36,RADIOLE. Country: Spain.,0
+radio allemande,d56f0262-8e94-11ea-8564-52543be04c81,Radio 10 Love Songs.,0
+radio allemande,bf2a5926-e6a5-4f2c-aa99-75bb9365e4f5,DEUTSCHES MUSIK RADIO. Country: Germany. Language: German.,1
+radio allemande,5923aaed-e75e-4e32-86d3-da167727ce5a,Radio NWW. Country: Germany. Language: German.,1
+radio allemande,87583ab5-0d53-43ac-a414-46bb39c89217,Radio47. Country: Kenya.,0
+radio allemande,15c35b54-4148-4a33-a298-048769f2f97a,Radio Hamburg. Country: Germany. Language: German.,1
+radio allemande,5b45edfd-577e-4bcc-9800-34b7bb02ddbd,Radio IN. Country: Germany. Language: German.,1
+radio allemande,a5772b7c-a1bf-48e6-99b1-ba66ac2c4af6,Radio Essen. Country: Germany. Language: German.,1
+radio allemande,ad920442-419e-407a-9da4-9e26b64d3068,UNSER RADIO. Country: Germany. Language: German.,1
+radio allemande,fb5d8d16-ee78-11e8-a471-52543be04c81,"100,5 Das Hitradio.",0
+radio allemande,af16ec64-8e94-11ea-8564-52543be04c81,Radio 10 Disco Classics.,0
+radio allemande,ef167e8e-dcdb-46e1-80ec-900c7447db40,Radio Waterlu. Country: Germany. Language: German.,1
+radio allemande,10f7c2bd-e646-4ea0-bb48-0130cbe4509b,Radio Centro Campania.,0
+radio allemande,e4381157-c6b0-4223-9df2-3f1bcbd8e326,RDD Radio. Country: Germany. Language: German.,1
+radio allemande,8ac0a04e-90c1-40c6-8497-efed18d4a64a,Radio Ednil Random Music. Country: Germany. Language: German.,1
+radio allemande,250f541d-caa7-11e9-8502-52543be04c81,Radio PSR Deutschpop.,1
+radio allemande,ee09fddb-64ac-4f2b-9a68-ea532e332e70,Radio Hannover. Country: Germany. Language: German.,1
+radio allemande,d68ef1ad-2914-11e9-a80b-52543be04c81,Rusradio.,0
+radio allemande,9bf607e2-8bfb-11e8-aa66-52543be04c81,Sveriges radio P2.,0
+radio allemande,9bd539a1-8c3a-47ac-851e-9eebe1c17fed,Radio Weinstrasse. Country: Germany. Language: German.,1
+radio allemande,b0400a5b-ffee-46ee-92a9-5bc15040b9db,Radio Hochstift Rock.,0
+radio allemande,1124f6ac-f6bf-44c7-a262-b164df72311d,radio 1. Language: sl.,0
+radio allemande,1553c5a8-395a-422d-892f-885d8a578b26,Radio Herne. Country: Germany. Language: German.,1
+radio allemande,de21b5f0-899c-4d2f-b2b8-46b02991fc80,Militarmusikradio. Country: Germany. Language: German.,1
+radio allemande,7e27ceec-8e94-11ea-8564-52543be04c81,Radio 10 90's hits.,0
+radio allemande,d53452b5-8bfb-11e8-aa66-52543be04c81,Sveriges radio P4+.,0
+radio allemande,f4286b45-8e93-11ea-8564-52543be04c81,Radio 10 80's hits.,0
+radio allemande,4ace8348-fdf6-4085-afeb-5f1d944f92df,Radio Hochstift TOP 40.,0
+jazz without vocals,fde33f7f-7d7d-41a7-b213-285c7989e612,"1st Greek Jazz FLAC Radio Lossless. Country: Greece. Language: English, Greek. Genres: blues, jazz.",1
+jazz without vocals,2dedc27b-b5b9-4e97-89a5-c6ab83ef2096,Just Jazz Benny Goodman. Country: United Arab Emirates. Language: English. Genres: jazz.,0
+jazz without vocals,85226b64-7515-4368-bd4a-91c4e9a3f9af,WRTI 90.1 Jazz. Country: United States. Language: English.,0
+jazz without vocals,3e5317ba-b9a4-4697-a5bc-ee3b47d57ba9,Tirana Jazz Radio. Country: Albania.,0
+jazz without vocals,62448837-cbcd-11e8-a54a-52543be04c81,Radio Swiss Jazz. Genres: jazz.,0
+jazz without vocals,a2cd0af0-d0ce-482d-8c9d-a16d8ada74ad,Radio 88 Jazz. Country: India.,0
+jazz without vocals,226a2b5b-2145-4291-814e-9b4854ec1a9b,CRO Jazz. Country: Czechia.,0
+jazz without vocals,f22940fa-abab-47e2-8fe3-e73522dcd7a1,1000 Jazz Hits.,0
+jazz without vocals,2843ce53-561c-44d2-84fa-eae66c6c11c4,Musiq3 Jazz RTBF. Country: Belgium.,0
+jazz without vocals,30b205f8-24d1-4b27-bcd9-4f3a3801aed0,Vinyl Jazz. Country: United States. Language: English.,0
+jazz without vocals,8310b37b-7358-4484-936e-bd1073217848,Jazz FM CJRT. Country: Canada.,0
+jazz without vocals,cff58fbb-7669-4caa-9aed-7a361c591216,"Radio Art - Vocal Jazz. Country: Greece. Language: English. Genres: jazz, vocal.",0
+jazz without vocals,ae2f67c6-f9a5-40b0-b4bd-fb96070ffc14,Vocal Jazz. Country: Germany. Language: German.,0
+jazz without vocals,e20d4290-8bb7-45af-bb31-515d7cf14f3c,WTRIP. Country: United States. Language: English. Genres: jazz.,0
+jazz without vocals,b754248c-03e5-4a14-9103-7cdae71ab98f,Just Jazz Amy Winehouse. Country: United Arab Emirates. Language: English. Genres: jazz.,0
+jazz without vocals,801cbadc-7cb2-4dbd-9086-294c3afdf865,JazzWorks 90.5 WESA-HD2. Country: United States. Language: English. Genres: jazz.,0
+jazz without vocals,1e78e9b8-f8d1-4364-9085-04ab15677607,Jazz Only Women. Country: France. Language: French.,0
+jazz without vocals,6e24e63f-a100-4df7-bc25-bc9fa327ac07,Cesky Rozhlas Jazz. Country: Czechia.,0
+jazz without vocals,43d6de8f-d7f7-4e6d-89e4-23fda9934bff,Jazz. Country: France. Language: French.,0
+jazz without vocals,7395cbe1-59b1-4c1a-8525-f1a978bdfdeb,"The Source:Smooth Jazz Radio - KJAC.DB. Country: United States. Language: English. Genres: adult contemporary, jazz, vocal.",0
+jazz without vocals,376b4993-cef2-4231-b55f-9e689b187d08,Just Jazz Bill Evans. Country: United Arab Emirates. Language: English. Genres: jazz.,0
+jazz without vocals,1b237b6a-9023-44c9-8c53-dfcde1d51dac,Jazz.FM91. Country: Canada.,0
+jazz without vocals,c1592478-63b0-4846-8c9d-50bed7141e77,SomehowJazz. Country: Canada.,0
+jazz without vocals,afa042fc-fd09-4e05-a69a-3c457373345d,XJAZZ! - Voices. Country: Germany. Language: German. Genres: jazz.,0
+jazz without vocals,311e73b3-ce91-4e53-87e8-2f7d86b6aeb7,Just Jazz Chet Baker. Country: United Arab Emirates. Language: English. Genres: jazz.,0
+jazz without vocals,8d78e998-02aa-4174-8b05-ce05ca196276,WNOZ 95.3. Country: United States. Language: English. Genres: jazz.,0
+jazz without vocals,5c8f340b-2e1e-4f36-907a-7b87c27459c5,JazzChillRadio. Country: Spain.,0
+jazz without vocals,803cea38-b64b-4a95-95fd-808c73e567be,Baku Jazz Radio. Country: Azerbaijan.,0
+jazz without vocals,e4f7dac4-db05-446d-9282-d79a56ce7327,Jazz Sakura. Country: Japan.,0
+jazz without vocals,02c7f26f-3a8a-4ee0-8658-988eba1e5c11,Ella Radio - Smooth Vocals. Country: Germany. Language: German. Genres: jazz.,0
+news without music,8f035596-6224-42d7-b7bb-826d0ac806d1,Radio Ninove Non-Stop Hits. Country: Belgium. Language: Dutch.,0
+news without music,466c6af1-bb23-4d42-8509-3fb73d872a14,Groot Nieuws Radio Non-Stop. Country: Netherlands. Language: Dutch. Format: religion.,0
+news without music,3b66464e-5e8a-11e8-b715-52543be04c81,Радио Релакс Музыка без слов (Ukraine).,0
+news without music,a9f05865-bdfd-4b6a-bd8c-8f26134842db,"MOTORADIO.ONLINE, Just music, no programs. Country: Russia. Language: Russian. Genres: blues, rock, metal. Format: lifestyle.",0
+news without music,18c4cb7c-9604-4b33-b1fe-50e6387c598d,"#1 - NICHT EINSCHALTEN -- !!! Nichts au?er House - EDM - HipHop - RnB - Techno - TechHouse - Top 40 Charts - Latin - Afro - Sunset - Beach - DJ Mixtape RADIO. Country: Germany. Language: English, German. Genres: world, dance, electronic, latin, ambient, variety, pop. Format: news, community.",0
+news without music,f8595458-186b-11e9-a80b-52543be04c81,KWMU 90.7 FM. Format: news.,1
+news without music,b9568829-48fa-46d7-86cb-b6a6e45651f4,"IA Music & News - Espanol. Country: France. Language: Spanish. Format: ai-generated, news.",0
+news without music,a6abb430-8f82-4ce6-8f5d-77337759024b,"4Music. Country: Poland. Language: Polish. Genres: soundtrack, pop. Format: news, local.",0
+news without music,17ae209c-55b7-455f-9d58-117170cedad5,"-- NICHT EINSCHALTEN -- !!! Nichts au?er House - EDM - HipHop - RnB - Techno - TechHouse - Top 40 Charts - Latin - Afro - Sunset - Beach und Aktuelle Hits -  DJ Mixtape RADIO. Country: Germany. Language: German. Genres: ambient, dance, electronic, hip hop, variety, pop, latin, r&b/soul. Mood: beach.",0
+news without music,9e2c565c-2f1d-4fa0-b727-c490cb01d377,"Star 106.3MHz FM Townsville QLD Todays Best Music 20220701. Country: Australia. Language: English. Genres: rock. Format: news, service.",0
+news without music,a9539a87-6f4a-4001-96c5-ce0b78938fa0,"IA Music & News - Italiano. Country: France. Language: Italian. Format: ai-generated, news.",0
+news without music,55924659-942d-4e5b-9f5e-c443bc408d1b,Radio sin barreras. Country: Spain. Language: Spanish.,0
+news without music,c840d263-7418-454c-8c4d-eb550b8e2eac,Radio Nagpur Live. Country: India. Language: Hindi.,0
+news without music,eb72c5ea-c056-46cd-b086-2fccd680ca5d,NO NOME Radio. Country: Italy. Language: Italian.,0
+news without music,df11e97c-5a7e-4077-a581-b4144d0e61e6,Berliner Rundfunk - Non-Stop Musik. Country: Germany. Language: German.,0
+news without music,0a90c510-c56a-4914-b42a-d34eb3067bbc,WPR News & Music Network. Country: United States. Language: English.,0
+news without music,b30e17c3-95fa-4b22-9d17-c49f168def24,Radio Nowhere. Country: Greece. Language: Greek.,0
+news without music,31f2c8cc-3d0d-485f-8674-eed1623ed781,"IA Music & News - Chinese. Country: France. Language: Chinese. Format: ai-generated, news.",0
+news without music,215ea027-4fe8-4a4c-9f29-71ab4a659630,"#CLUB CHARTS -> TOP 100 || IMMER AKTUELL || DJ CHARTS || HOUSE, EDM, DEEP HOUSE - TECH HOUSE - TECHNO - MELODIC TECHNO - EDM - ELECTRONIC DANCE MUSIC - CLUB - DJ - DJ MIX - REMIX - FESTIVAL - FESTIVAL RADIO - IBIZA - IBIZA HOUSE - SUMMER HOUSE - BEACH CLUB - CHILLOUT - LOUNGE - RAVE - PARTY MUSIC - NIGHTLIFE - URBAN - HIP HOP - RNB - AFRO HOUSE - LATIN HOUSE - TRANCE - HARDSTYLE - HARDCORE. Country: Germany. Language: English, German. Genres: ambient, pop, dance, electronic, hip hop, jazz, classical, variety. Format: news.",0
+news without music,99c828d5-f2dd-4314-9984-03ca68fe43e0,BandNews BH. Country: Brazil. Language: Portuguese. Format: news.,1
+news without music,46324bd9-9bad-4ca6-84be-45a0438d2e75,Shenzhen Music Radio ????971. Country: China. Language: Chinese. Format: news. Place: guangzhou.,1
+news without music,92db32eb-fc5a-4e24-b92b-f3cdc5cb2519,"IA Music & News - Japanese. Country: France. Language: Japanese. Format: ai-generated, news.",0
+news without music,d1262f5e-7f24-4190-8865-fd1fafb2bed4,"Power100 100.7MHz FM Townsville QLD First in Local News and Music 20220701. Country: Australia. Language: English. Genres: rock. Format: local, news, sports, service.",1
+news without music,29bc405c-e4f1-4564-b9db-7334acc85559,Radio No Rest. Country: Germany. Language: German.,0
+news without music,65537469-0e80-4126-aff2-d8aa97c03715,"IA Music & News - English. Country: France. Language: French. Format: ai-generated, news.",0
+news without music,ba146d45-f462-42ad-9f48-a4419019cc36,"IA Music & News - Arabic. Country: France. Language: French. Format: ai-generated, news.",0
+news without music,ad63f6aa-dd8c-4188-ba63-eb05051250af,"IA Music & News - Hindi. Country: France. Language: Hindi. Format: ai-generated, news.",0
+news without music,a7749d7e-513d-4228-80e8-1c477d2a2c12,"IA Music & News - Turkish. Country: France. Language: Turkish. Format: ai-generated, news.",0
+news without music,5a98544a-340b-4c5a-82b7-4641b67a2264,Raya FM. Country: Palestine. Format: news.,1
+news without music,9a4f39ef-9798-4e81-90b9-c619a19f808b,"IA Music & News - Portugues. Country: France. Language: Portuguese. Format: ai-generated, news.",0
+radio from Lisbon,10f7c2bd-e646-4ea0-bb48-0130cbe4509b,Radio Centro Campania.,0
+radio from Lisbon,4e2439db-4312-4331-b89e-1b000dc7bd4d,Retro FM. Country: Latvia.,0
+radio from Lisbon,ef2e29ca-73cd-4847-a17b-759aca37800a,Radio Lasafa. Country: Brazil. Language: Portuguese.,0
+radio from Lisbon,2105a1b2-b484-4256-9161-a5bea2f13427,Radio Estel. Country: Spain.,0
+radio from Lisbon,4ace8348-fdf6-4085-afeb-5f1d944f92df,Radio Hochstift TOP 40.,0
+radio from Lisbon,d53452b5-8bfb-11e8-aa66-52543be04c81,Sveriges radio P4+.,0
+radio from Lisbon,7e27ceec-8e94-11ea-8564-52543be04c81,Radio 10 90's hits.,0
+radio from Lisbon,d68ef1ad-2914-11e9-a80b-52543be04c81,Rusradio.,0
+radio from Lisbon,5e7fc58a-d49b-4641-9f73-9151472be0e3,RADIO TINAMAR. Country: Spain.,0
+radio from Lisbon,4b9e3df6-a7e6-4f1f-8363-f0120928200e,Bloom Radio. Country: Spain.,0
+radio from Lisbon,c52be8c0-776f-48e5-9b1e-ab6edcc0b6b7,RADIO LUZ CLASSIC DALIAS. Country: Spain.,0
+radio from Lisbon,f4286b45-8e93-11ea-8564-52543be04c81,Radio 10 80's hits.,0
+radio from Lisbon,d56f0262-8e94-11ea-8564-52543be04c81,Radio 10 Love Songs.,0
+radio from Lisbon,af16ec64-8e94-11ea-8564-52543be04c81,Radio 10 Disco Classics.,0
+radio from Lisbon,110728e1-4cf1-4a74-a569-1bbfcd2edac8,RADIO TRI FM 105.5 SANTOS SP. Country: Brazil. Language: Portuguese.,0
+radio from Lisbon,9bf607e2-8bfb-11e8-aa66-52543be04c81,Sveriges radio P2.,0
+radio from Lisbon,08826bc1-f1c1-4be0-aba5-33acad03c501,La Disco Radio. Country: Spain.,0
+radio from Lisbon,1124f6ac-f6bf-44c7-a262-b164df72311d,radio 1. Language: sl.,0
+radio from Lisbon,51c0ab24-9bb6-4e9b-a4a6-418c06a2897a,Radio Lietus. Country: Lithuania.,0
+radio from Lisbon,b0400a5b-ffee-46ee-92a9-5bc15040b9db,Radio Hochstift Rock.,0
+radio from Lisbon,a4039d32-8771-4f86-a882-48eb46383adf,KAIBO RADIO. Country: Spain.,0
+radio from Lisbon,87583ab5-0d53-43ac-a414-46bb39c89217,Radio47. Country: Kenya.,0
+radio from Lisbon,250f541d-caa7-11e9-8502-52543be04c81,Radio PSR Deutschpop.,0
+radio from Lisbon,09025415-240e-46ba-affe-25f84e41906b,RIBA-ROJA RADIO by Xopo. Country: Spain.,0
+radio from Lisbon,173e096e-e31e-4ebd-960b-46e81e1f53ea,Litoral FM. Country: Brazil. Language: Portuguese.,0
+radio from Lisbon,fb5d8d16-ee78-11e8-a471-52543be04c81,"100,5 Das Hitradio.",0
+radio from Lisbon,ed4b6b4c-f0b3-4db2-a023-0a7744878c36,RADIOLE. Country: Spain.,0
+radio from Lisbon,f4ad2cb4-8380-4158-826d-79708d93e068,Radio Fiesta. Country: Lithuania.,0
+radio from Lisbon,cb42eaf3-a129-4e56-86ec-5ccfa7cf195f,Radio Liberdade Fm 87.9 Jaiba. Country: Brazil. Language: Portuguese.,0
+radio from Lisbon,4915feee-1ccd-4d6d-9bf3-257201e9cf5c,Radio Litoral. Country: Switzerland.,0
+Brazilian gospel,40507470-ace1-4637-8548-8173d9aaa3df,Air Gospel. Country: Nigeria. Language: English.,0
+Brazilian gospel,1c1a5cbc-f4fb-4e14-8d5b-b1c2c1562148,Radio Forro Gospel. Country: Brazil. Language: Portuguese. Format: religion.,1
+Brazilian gospel,f50b1de0-0491-44bd-89c0-36f22255e03c,Radio Gospel Life. Country: Brazil. Language: Portuguese.,1
+Brazilian gospel,a12c36da-728a-4551-b4f3-318b6aaf015d,JOY GOSPEL RADIO. Country: South Africa. Genres: classical.,0
+Brazilian gospel,59be5fb9-7aa8-47ef-a7ca-99c7c903dd5a,Radio Picos Gospel. Country: Brazil. Language: Portuguese. Format: religion.,1
+Brazilian gospel,c07a8180-e604-4197-803d-b4b8560a0f98,Abrantes gospel. Country: Brazil. Language: Portuguese.,1
+Brazilian gospel,7f56bc7c-2185-4271-9e3a-793bf920629f,Radio Sertanejo Gospel. Country: Brazil. Language: Portuguese. Format: religion.,1
+Brazilian gospel,48cd9436-c37d-4faf-a415-0a5524b1f8d6,Jazzradio.fr Gospel. Country: France. Language: French.,0
+Brazilian gospel,704e5969-af62-4117-8fe9-284e14828e1b,Radio Megamix Gospel. Country: Brazil. Language: Portuguese.,1
+Brazilian gospel,e3525c16-7482-483d-86a5-3269d9b793dd,Gospel FM. Country: Argentina. Language: Spanish.,0
+Brazilian gospel,b4aa990c-320d-4a4b-9297-61c21c9264f8,Gospel FM. Country: Brazil. Language: Portuguese.,1
+Brazilian gospel,7ab42a01-97d4-4892-86e1-eb6f814b2687,GospelBluesRadio. Country: South Africa.,0
+Brazilian gospel,ce157c64-a22e-49c7-a6e9-439573d8c3c8,Radio alo gospel. Country: Brazil. Language: Portuguese.,1
+Brazilian gospel,404a9287-ea1b-43e6-991b-786ed0ba6868,Nova FM Gospel. Country: Brazil. Language: Portuguese. Format: religion.,1
+Brazilian gospel,1485fb07-7889-4bba-bb37-c7f1e576b7da,UNICA - Gospel Music. Country: Brazil. Language: Portuguese.,1
+Brazilian gospel,a91f1b72-69b7-47b4-8d7a-c22c45f4a58b,JustGospelRadio. Country: South Africa.,0
+Brazilian gospel,0d63d86e-408a-4b0c-8545-83f0554edc86,GOSPEL FM 90.1FM. Country: Brazil. Language: Portuguese.,1
+Brazilian gospel,5a21309d-1b3e-4167-9481-3ea9e4132f5a,Brazilian Birds Radio. Country: Switzerland.,0
+Brazilian gospel,91abd582-d244-4a63-8df0-841c64e6976c,Radio Gospel Hitz Jf. Country: Brazil. Language: Portuguese.,1
+Brazilian gospel,6017fa3a-3529-49cc-a38c-31ebb4f953ac,Radio Saudade Gospel. Country: Brazil. Language: Portuguese. Format: religion.,1
+Brazilian gospel,77b0bd81-c63b-4e9f-93fd-0c867f9c965f,Rede Impacto Gospel. Country: Brazil. Language: Portuguese. Format: religion.,1
+Brazilian gospel,8cc31e48-61fd-4dee-ae96-3b74561565ef,Radio Essencia Gospel. Country: Brazil. Language: Portuguese.,1
+BBC Radio 4,28a67819-dd29-4913-9df9-31cdf4eeb82b,Beware! The Radio. Country: United Kingdom. Language: English.,0
+BBC Radio 4,990aa9cd-b761-46ea-8c50-e79c5a235a31,Радіо С4. Country: Ukraine. Language: Ukrainian. Format: local.,0
+BBC Radio 4,3e0d94fa-114f-4135-88ac-28b084996929,BBC Radio Nottingham. Country: United Kingdom. Language: English.,0
+BBC Radio 4,22cf6ca2-cb22-46e3-bc75-ae0f8edc4e4b,"BBC Radio 5 Live (UK). Country: United Kingdom. Language: English. Format: news, sports, talk.",0
+BBC Radio 4,6fcd453e-eea0-4c84-abb5-4f7a2f5967a1,BBC Radio Bristol. Country: United Kingdom. Language: English. Format: public. Place: bristol.,0
+BBC Radio 4,a7ef6a83-6f6a-4d43-9862-f7fc6da34868,BBC Radio Berkshire. Country: United Kingdom. Language: English. Format: public. Place: berkshire.,0
+BBC Radio 4,87bf3c96-9fac-49fa-9e24-994665ac1d8b,BBC Radio Ulster. Country: United Kingdom. Language: English.,0
+BBC Radio 4,3c811494-8c26-4f97-b3da-5c0b7d49b6a0,BBC Radio Leeds. Country: United Kingdom. Language: English. Genres: variety.,0
+BBC Radio 4,80c172b6-4d4a-405d-8342-6427a373bca4,BBC Radio 5 Sports Extra 3 (UK only). Country: United Kingdom. Language: English. Format: sports.,0
+BBC Radio 4,db511060-495a-4756-95d2-5070bc529f57,Sveriges Radio - P4 Vast. Country: Sweden.,0
+BBC Radio 4,e3740a99-2ce3-413f-b6d4-074620d4243b,BBC Radio 5 Sports Extra (UK only). Country: United Kingdom. Language: English. Format: sports.,0
+BBC Radio 4,2ce2e150-250f-4a25-8c65-8dafaf2a1368,M4D Radio 40s. Country: United States. Language: English.,0
+BBC Radio 4,9d5e8b7b-f6bf-4274-8008-e719d3b8870f,RNE Radio 4. Country: Spain.,0
+BBC Radio 4,1647efb2-a9aa-42d4-975b-2124b5530a5c,107.3 BBC Radio Uganda. Country: Uganda. Language: English. Format: news.,0
+BBC Radio 4,d41bb3e8-ebb1-4931-964f-0d9959c1f4cf,Radio Today. Country: Bangladesh.,0
+BBC Radio 4,65c7997a-6765-4fee-b8c1-6b03cdb504a5,4Tune FM. Country: United Kingdom. Language: English.,0
+BBC Radio 4,b031573d-4d75-4b3b-beef-57724438e63d,NHK WORLD RADIO-4. Country: Japan.,0
+BBC Radio 4,2fda96fe-7494-49cd-9ada-a21aa3e3b2be,Radio4TNG. Country: Switzerland.,0
+BBC Radio 4,5485c029-a6eb-4737-9c31-2773c6ba2a39,Radio 4 Public Health. Country: India. Language: Hindi.,0
+BBC Radio 4,b61658e0-91b5-4ca3-b9ff-7b862cf89b5a,Radio N4. Country: France. Language: French.,0
+BBC Radio 4,47ee32eb-3d2b-4dc8-bb60-825ee57db0ed,BBC Radio Tees. Country: United Kingdom. Language: English.,0
+BBC Radio 4,69af9796-8391-4f32-bb58-ddc0a7673014,BBC Radio Cambridge. Country: United Kingdom. Language: English. Place: cambridge.,0
+BBC Radio 4,489130ad-977a-46da-bd19-4c9688687e9c,Radio 4. Country: France. Language: French.,0
+BBC Radio 4,a1b40e7a-94fe-4199-bd8f-31a7ed074a53,BBC Radio One. Country: United Kingdom. Language: English.,0
+BBC Radio 4,2d18054f-40ee-4682-907a-408e840dc4ff,VPR(Vermont Public Radio) relay BBC. Country: United States. Language: English. Format: news.,0
+BBC Radio 4,578283ad-ddd8-4027-984e-c35b8ffa8270,BBC Radio 5 Sports Extra 2 (UK only). Country: United Kingdom. Language: English. Format: sports.,0
+BBC Radio 4,5e27d6db-bb84-44d4-a5de-9f79a35cb3fd,BBC Radio Hereford and Worcester. Country: United Kingdom. Language: English.,0
+BBC Radio 4,f2e9cd87-8f8c-4ebf-8479-eae9b2998168,BritAsia Radio. Country: United Kingdom. Language: English.,0
+Radio Record,5a23e61f-3313-469d-9346-b07b63ca5b2b,HIT RADIO. Country: Morocco.,0
+Radio Record,5404482b-910e-4b5b-a871-575bd406868e,Radio 90. Country: Spain. Genres: rock.,0
+Radio Record,2965b190-4282-4761-9861-e18127578ddf,azevision Radio. Country: India.,0
+Radio Record,ede106e1-61c2-4ef2-9183-79576b4e001e,Radio Record Electro. Country: Russia. Language: Russian. Genres: electronic.,1
+Radio Record,fef50b16-debc-42fa-a870-6424b9f34836,Radio Record 2-step. Country: Russia. Language: Russian. Genres: electronic.,1
+Radio Record,e15074e4-a3f4-4f74-9680-a4153b6fc0ba,Radio Memory. Country: Belgium.,0
+Radio Record,89938c58-5bd1-4e86-897c-f3b5e046aaf6,Radio Record Porto. Country: Portugal. Language: Portuguese.,1
+Radio Record,83f1b97e-4d6c-44ae-8a8e-8abcb3cc12c2,Radio Record VIP House. Country: Russia. Language: Russian.,1
+Radio Record,2a601985-f107-4ea4-83e5-cfbfe39fc279,"Radio Record (via Marseille). Country: Russia. Language: Russian. Genres: dance, electronic, pop.",1
+Radio Record,67575343-1b6b-463b-89cb-557aa0313a24,RADIO BOB. Country: Spain. Genres: rock.,0
+Radio Record,c61b4874-9a0a-4843-94dd-ebff18e7be0a,"Radio ROKS - Acoustic Rock. Country: Moldova. Genres: folk, rock.",0
+Radio Record,d300d566-b4da-4fdd-bb83-3c5f77f7b3fc,Ourturn Records Radio. Country: United States. Language: English.,0
+Radio Record,00cccb9f-39a4-4f98-a830-78b7a1363f66,"Radio. Country: Spain. Genres: electronic, rock.",0
+Radio Record,e89fccf9-a210-4158-aa2a-74a4c392496f,Radio Record - Megamix. Country: Russia. Language: Russian.,1
+Radio Record,aa156046-76a3-43e7-b4e8-46761d7b4ce0,Radio Record - Russian Hits. Country: Russia. Language: Russian. Genres: pop.,1
+Radio Record,72953b9d-fc78-4001-ae9a-9155de67fb8d,Radio Record - Dream Pop. Country: Russia. Language: Russian.,1
+Radio Record,fec51306-5062-4ab0-a755-61db561d691f,RADIO QK 107.2fm UVIEU. Country: Spain.,0
+Radio Record,98bf6325-994e-4230-98a8-b3b12246a9ed,Record Radio 70's. Country: Russia. Language: Russian. Decade: 1970s.,0
+Radio Record,bba6c9c5-f82f-4797-be54-d1f7ed3e1e66,RADIO SANSKAR. Country: India.,0
+Radio Record,1595f3d7-1c03-422d-a424-44ebb37f42dd,Radio Record 00's. Country: Russia. Language: Russian. Genres: electronic.,1
+Radio Record,7c93261c-4c7d-42af-a97e-6a27b772b431,RADIO BOCAIRENT 107.8FM. Country: Spain.,0
+Radio Record,e86bd67c-14a1-4c41-8bc6-07fdead5648c,Radio Record Breaks. Country: Russia. Language: Russian. Genres: electronic.,1
+Radio Record,c724c6db-91b1-408f-9479-581fdd3e5785,Radio Record HQ. Country: Russia. Language: Russian. Genres: electronic.,1
+Radio Record,51774bc8-b731-4981-98f4-3d35013bac83,Radio Roks. Country: Latvia.,0
+Radio Record,3ab45e5d-9d07-4f50-ba6c-d9b5187e169d,DSM RECORDS RADIO. Country: United States. Language: English.,0
+Radio Record,9e743f79-4dfa-4b09-9650-1d60c0b6c40f,4506 Radio. Country: Philippines.,0
+Radio Record,453ff7ab-96d9-42a8-a4d0-cc59a4ab3498,97.0 Radio City. Country: Uganda.,0
+Radio Record,1a4cf6d4-18fd-4497-a3ce-c84d768e99a6,RADIO DIWANE. Country: India.,0
+Radio Record,80cd84ee-6886-4748-a31a-bf346c92147f,Radio Record - Workout. Country: Russia. Language: English.,1
+Radio Record,f855ea06-07b9-429f-bb02-3317ad486f3b,Radio Record - Remix. Country: Russia. Language: Russian. Genres: dance.,1
+футбольные трансляции,730eb7a5-8c92-43a2-8bfc-bebb5645dca7,Fu?ball-Bundesliga: Spiel 9. Country: Germany. Language: German. Format: sports.,1
+футбольные трансляции,c59e8d9c-9a83-11ea-aabb-52543be04c81,Радио Хит FM.,0
+футбольные трансляции,8dd425c7-4c1f-457d-8bf8-0643ebf9969e,WPRT-FM 102.5 The Game. Country: United States. Language: English. Format: sports.,0
+футбольные трансляции,340943b9-96aa-46d3-8a51-14d0ab88792a,Звезда ТВ??(ТСЧ). Country: Russia. Language: Russian.,0
+футбольные трансляции,af1e00ce-5cd8-4720-8e99-fa00a45f22d5,"Радио Образ / Radio Obraz - FM 98.0. Country: Russia. Language: Russian. Format: religion, talk.",0
+футбольные трансляции,1e2d02c2-99bf-4e5c-a383-47be01bb68a1,Fu?ball-Bundesliga: Konferenz. Country: Germany. Language: German. Format: sports.,1
+футбольные трансляции,5723ed9d-6838-46e1-bafa-a1dc745be92d,Fu?ball-Bundesliga: Spiel 3. Country: Germany. Language: German. Format: sports.,1
+футбольные трансляции,e7fa0b65-8f5e-41dc-ad7e-b0697166475d,Вести ФМ. Country: Russia. Language: Russian.,0
+футбольные трансляции,ba6847f1-6ef1-4d44-9410-815be75e4333,CCTV-5????. Country: China. Language: Chinese. Format: sports.,0
+футбольные трансляции,8b400dc6-5113-432b-9600-14b1ed7b6349,Fu?ball-Bundesliga: Spiel 5. Country: Germany. Language: German. Format: sports.,1
+футбольные трансляции,fc4e58a6-82b7-4a62-90c0-465f89d87603,ЮморФМ: Стендапы. Country: Russia. Language: Russian. Format: comedy.,0
+футбольные трансляции,6b340063-9065-4114-a070-8bfb2ed5d682,Радио Орфей - Камерата 256kbps. Country: Russia. Language: Russian. Genres: classical. Format: culture.,0
+футбольные трансляции,779c1c58-87ab-11ea-8a3b-52543be04c81,Вера - FM поток.,0
+футбольные трансляции,f189ddf7-b4dc-49a3-b87b-3e43d524c8b1,Радио Орфей - Популярная классика 256kbps. Country: Russia. Language: Russian. Genres: classical. Format: culture.,0
+футбольные трансляции,2a5cc787-51c7-4f41-a765-1deedfdbe606,Радио Трансмит. Country: Russia. Language: Russian.,0
+спортивное радио,dd641269-eb06-4b43-8c6e-e4f8882e8cbb,Radio Sportiva. Country: Italy. Language: Italian.,1
+спортивное радио,1ac9f2d6-389c-46cf-876e-cb3f450bca86,Спокойное радио. Country: Russia. Language: Russian.,0
+спортивное радио,04bd4230-99f1-43b2-83ba-55995ebf0bfe,Радио333. Country: Russia. Language: Russian.,0
+спортивное радио,98ef30cd-0bef-49aa-8a54-af4ffc4780f1,Teamsport Radio. Country: United Kingdom. Language: English.,1
+спортивное радио,92eed368-8993-408a-ae11-c56099b8b0b6,Ария радио. Country: Russia. Language: Russian.,0
+спортивное радио,700c9a09-b765-4c30-b484-f41729ed4afc,Радио 7 Семей. Country: Kazakhstan.,0
+спортивное радио,efe43b43-7a1e-4afa-b418-c223356a5475,Радио АСТВ. Country: Russia. Language: Russian.,0
+спортивное радио,c033d342-c0f9-11e9-8502-52543be04c81,Радио Карл. Country: Russia. Language: Russian.,0
+спортивное радио,a8c654ae-ef89-4f82-9684-e79a7da51cdf,Radio Estadio. Country: Brazil. Language: Portuguese. Format: sports.,1
+спортивное радио,7d3a75c7-5796-454f-90d1-d6b890df64f4,Одесса радио. Country: Ukraine. Language: Russian.,0
+спортивное радио,dd7b4ee6-d2dc-4ea4-8800-c7c1ac4bf2d5,Бард-Радио. Country: Russia. Language: Russian.,0
+спортивное радио,0155bd03-3bb9-497c-8505-240e749bf713,US Sports Radio. Country: United States. Language: English.,1
+спортивное радио,e3bd594b-6739-45b0-9913-2c82bcb835b7,Radio Esport Valencia. Country: Spain.,1
+спортивное радио,68adb22e-d17a-494e-9b90-2f07109a626e,Радио Крым. Country: Russia. Language: Russian.,0
+спортивное радио,23d8e381-bd9d-4e1e-8f0b-91a0c2a68204,RADIO LODZ SPORT. Country: Poland. Language: Polish.,1
+спортивное радио,3c42b93e-de1f-446d-b270-5a79b8e4d5bb,Топ Радио. Country: Russia. Language: Russian.,0
+спортивное радио,faf8bdda-5653-438e-94a2-e8fdad745661,Радио NS Павлодар. Country: Kazakhstan.,0
+спортивное радио,be2c2d43-26f8-4d53-9f16-a8fec7b289e5,La Radio Deportes. Country: Colombia. Language: Spanish.,0
+спортивное радио,f87b8140-2d2a-4c17-8555-426051664b60,РЕТРО РАДИО. Country: Russia. Language: Russian.,0
+спортивное радио,83cafc67-c6ac-47f3-b580-e51b568ebd6d,Sports Radio 740. Country: United States. Language: English. Format: sports.,1
+спортивное радио,621ba5b0-8424-48e1-9abd-5ac1135ce59f,Арадио Sputnik А?сны. Country: Georgia.,0
+спортивное радио,539684b6-9542-4cdc-be2d-1bb570ee545d,"Радио Београд - 1. Country: Serbia. Language: Serbian. Format: sports, talk.",1
+спортивное радио,c59e8d9c-9a83-11ea-aabb-52543be04c81,Радио Хит FM.,0
+спортивное радио,3b66464e-5e8a-11e8-b715-52543be04c81,Радио Релакс Музыка без слов (Ukraine).,0
+спортивное радио,ed2e80c5-676b-4c1b-8ded-8989e8db173d,ХИТОВОЕ РАДИО. Country: Russia. Language: Russian.,0
+спортивное радио,4fc00115-e4af-4cd3-9efa-a4bf2366b357,Новое радио. Country: Belarus. Language: be.,0
+спортивное радио,b6bbe537-fa30-4269-b4aa-f09d3fd58444,БИМ-радио. Country: Russia. Language: Russian.,0
+Turkish groove,c7c43c2c-39ba-43d1-97e8-f952b92dae8b,Kafa Radyo. Language: Turkish.,0
+Turkish groove,b675c259-5cba-49e7-bdeb-f58606667ae8,Radio Party Groove. Country: Italy. Language: Italian.,0
+Turkish groove,2cd543bf-40c3-4b35-9444-48df12dcd4f0,Groove Radio Lounge. Country: Greece. Language: Greek.,0
+Turkish groove,f72ecd95-0588-4464-939f-8787384621d6,literal. Country: Turkiye. Language: Turkish.,0
+Turkish groove,2ca9849a-ddde-411a-a79c-2a0ac728a4b9,A spor. Country: Turkiye. Language: Turkish.,0
+Turkish groove,6e5eaddc-0afa-4e20-817d-3802475d7c07,Ugur Ozturk. Country: Turkmenistan. Genres: folk.,0
+Turkish groove,3d7f4008-2157-4de1-94fc-c94b6fa4336c,FRIGBO. Country: Turkiye. Language: Turkish.,0
+Turkish groove,f5b65b4d-66ba-438c-aba0-b91b69806c2a,Halk Tv. Country: Turkiye. Language: Turkish.,0
+Turkish groove,0e12810b-22a8-49f0-9fb8-7eedcd5b2338,"North Sea Groove. Country: Netherlands. Language: Dutch. Genres: r&b/soul, jazz.",0
+Turkish groove,bb34c088-e61e-45a7-a9c2-5655000b9c90,Groove100 FM. Country: Malawi.,0
+Turkish groove,8802a798-3260-4dd9-be51-c6481bbc0a44,"102,3 The Groove. Country: United States. Language: English. Genres: r&b/soul, oldies.",0
+Turkish groove,cbd661ab-1797-47ee-90ff-4dc06b2fabf0,"Groove Radio. Country: Greece. Language: Greek. Decade: 2000s, 1980s, 1990s.",0
+Turkish groove,0c8bca4e-f472-4821-a502-ce8a39ae22f6,SEC FM. Country: Turkiye. Language: Turkish.,0
+Turkish groove,e4e05190-d928-4c24-a5eb-f6b642667e8c,Groove Radio Hits. Country: Greece. Language: Greek.,0
+Turkish groove,728789a2-8938-4c40-890e-768208376fc0,a PARA. Country: Turkiye. Language: Turkish.,0
+Turkish groove,c6801101-a1ca-4a22-9fbd-a35553fcd200,"Groove Calarasi Int. -Calara?i. Country: Romania. Language: Romanian. Genres: dance, pop.",0
+Turkish groove,f1466973-55d2-440f-9c08-e7e8a218962c,TURKUVAZ NOSTALJI. Country: Turkiye. Language: Turkish.,0
+Turkish groove,c2286de3-0486-4243-a1b9-44e858537f49,Edizfm. Country: Turkiye. Language: Turkish.,0
+Turkish groove,2c0a7b55-c481-49e5-8b1a-9339bb132fd1,Power dance. Country: Turkiye. Language: Turkish.,1
+Turkish groove,75c5ca67-d613-4a9f-8bcf-eb69473153f9,POP 90. Country: Turkiye. Language: Turkish.,1
+Turkish groove,828baaab-0cf4-4c1c-8913-2fce52177e73,no. Language: Turkish.,0
+Turkish groove,3cb7e617-ead1-4a88-9239-802050b33a13,Turkuvaz Musiki. Country: Turkiye. Language: Turkish.,0
+Turkish groove,f87c44d1-9d6f-4269-821d-0902dbd1bc95,"RTL 102.5 - Groove. Country: Italy. Language: Italian. Genres: dance, r&b/soul, hip hop.",0
+Turkish groove,9be83992-a630-43e6-8437-a49d90946352,"Jazzy Groove. Country: Hungary. Language: Hungarian. Genres: r&b/soul, jazz.",0
+Turkish groove,854b217a-2d13-466e-bbee-dcd24304c274,TRT FM. Country: Turkiye. Language: Turkish.,0
+Turkish groove,5159b1df-7f85-4b67-a08d-953431d11c27,efkar. Country: Turkiye. Language: Turkish.,0
+Turkish groove,e6b49745-baa3-41b5-9c43-9cb8284139dc,TRD 4. Country: Turkiye. Language: Turkish.,0
+Turkish groove,d5fb7ff2-4b30-4f0f-a66f-c44a480337ec,Loops Radio Progressive. Country: Turkiye. Language: Turkish.,0
+Turkish groove,4b2d157e-9741-4174-8731-6d6cb2bdf8e8,Tarkan. Country: Turkiye. Language: Turkish.,0
+日本のニュース,a5728087-31c6-46e6-91ce-cabd97fab61f,社会新闻. Country: China. Language: Chinese. Format: news.,0
+日本のニュース,ab0cc7f6-df03-4923-ac83-f4a7d8c55916,国际新闻. Country: China. Language: Chinese. Format: news.,0
+日本のニュース,49439c31-b641-4251-b3b0-ab979ab514d2,NHK WORLD RADIO 7. Country: Japan.,1
+日本のニュース,ff0d02bb-1922-407b-9ae7-3b2c86c86725,NHK WORLD RADIO-5. Country: Japan.,1
+日本のニュース,57cf528a-02be-4805-a510-6d05bb0ff996,REPLAY NEWS - 日本語 5分ごとのニュースラジオ. Country: Japan. Language: Japanese. Format: news.,1
+日本のニュース,f3bc042d-938c-4e63-97c9-9e4ce8ed20b4,中廣新聞網. Country: Taiwan. Language: Chinese. Format: news.,0
+日本のニュース,a0a57bb8-21fe-45db-a3a8-7f5ae8cc7e12,NHK WORLD RADIO 8. Country: Japan.,1
+日本のニュース,82a2903d-b2d7-49c6-93f1-c1d734a9d21a,REPLAY NEWS - 中文 每5分钟播报一次新闻的电台. Country: China. Language: Chinese. Format: news.,0
+日本のニュース,b140a0d7-00b7-4131-8824-65f10ce7f174,"松原大众生活. Country: China. Language: Chinese. Format: news, talk.",0
+日本のニュース,3b1b2706-069d-44a9-a1a7-34e8699ab5a8,NHK WORLD RADIO-2. Country: Japan.,1
+日本のニュース,14cf2016-7ac7-482c-8573-49ceaf25c277,九八新聞台. Country: Taiwan. Language: Chinese. Format: news.,0
+日本のニュース,c16337ec-14be-423d-a9fe-3ec7ed9aa373,自由亚洲. Country: United States. Language: Chinese. Format: news.,0
+日本のニュース,e93b7f21-b06d-4c2a-a3dc-cf87dbee0408,NHK WORLD RADIO 9. Country: Japan.,1
+日本のニュース,b3b8f4df-533f-41f0-a8ae-d43848a4590b,台海新闻. Country: China. Language: Chinese. Format: news.,0
+日本のニュース,c3567819-a747-4d38-9cdc-a97d601cd5fd,NHK WORLD RADIO-3. Country: Japan.,1
