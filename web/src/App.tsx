@@ -40,23 +40,24 @@ function App() {
   const q = query.trim().toLowerCase();
   const searching = q !== '' || country !== '';
 
+  // In "recent" mode the filters narrow the history, otherwise the whole catalogue.
+  const pool = mode === 'recent' ? recentList : stations;
+
   const matches = useMemo(
     () =>
       searching
-        ? stations.filter(
-            s => s.name.toLowerCase().includes(q) && (!country || s.country === country),
-          )
+        ? pool.filter(s => s.name.toLowerCase().includes(q) && (!country || s.country === country))
         : [],
-    [stations, q, country, searching],
+    [pool, q, country, searching],
   );
 
-  function changeMode(next: ListMode) {
+ /* function changeMode(next: ListMode) {
     setMode(next);
     if (next === 'recent') {
       setQuery('');
       setCountry('');
     }
-  };
+  };*/
 
   if (loading) {
     return (
@@ -93,7 +94,8 @@ function App() {
         currentId={current?.stationuuid ?? null}
         onSelect={setCurrent}
         mode={mode}
-        onModeChange={changeMode}
+       /* onModeChange={changeMode}*/
+        onModeChange={setMode}
       />
       <Player station={current} onPlayStart={addRecent} />
     </main>
