@@ -1,73 +1,73 @@
 # RadioPeck catalogue report
 
-Generated: 2026-12-30 10:04 UTC
+Generated: 2026-12-31 09:57 UTC
 
 ## Filtering funnel
 
 | Step | Stations | Of raw | Lost |
 |---|---|---|---|
-| Records downloaded | 71887 | 100.0% |  |
-| After removing repeated station IDs (pagination overlap) | 71885 | 100.0% | -2 |
-| Stream passed the last availability check | 70753 | 98.4% | -1132 |
-| Has a resolved stream URL | 70752 | 98.4% | -1 |
-| Stream URL is HTTPS (required on a GitHub Pages site) | 51642 | 71.8% | -19110 |
-| After removing duplicate stream URLs | 51462 | 71.6% | -180 |
-| After removing same name + country duplicates | 49548 | 68.9% | -1914 |
+| Records downloaded | 84143 | 100.0% |  |
+| After removing repeated station IDs (pagination overlap) | 84142 | 100.0% | -1 |
+| Stream passed the last availability check | 83204 | 98.9% | -938 |
+| Has a resolved stream URL | 83164 | 98.8% | -40 |
+| Stream URL is HTTPS (required on a GitHub Pages site) | 63304 | 75.2% | -19860 |
+| After removing duplicate stream URLs | 63124 | 75.0% | -180 |
+| After removing same name + country duplicates | 61118 | 72.6% | -2006 |
 
 
-## Metadata quality (49548 stations after cleaning)
+## Metadata quality (61118 stations after cleaning)
 
 | Tags per station | Stations | Share |
 |---|---|---|
-| 0 tags | 22720 | 45.9% |
-| 1-2 tags | 14559 | 29.4% |
-| 3-5 tags | 8330 | 16.8% |
-| 6+ tags | 3939 | 7.9% |
+| 0 tags | 25191 | 41.2% |
+| 1-2 tags | 18377 | 30.1% |
+| 3-5 tags | 11995 | 19.6% |
+| 6+ tags | 5555 | 9.1% |
 
 
-Unique tags: 8783; used by a single station only: 4951 (56.4%).
+Unique tags: 9684; used by a single station only: 5565 (57.5%).
 
 | Field filled in | Stations | Share |
 |---|---|---|
-| language | 37471 | 75.6% |
-| country code | 49360 | 99.6% |
-| state/region | 23580 | 47.6% |
-| coordinates | 22080 | 44.6% |
-| homepage | 41891 | 84.5% |
-| favicon | 32945 | 66.5% |
-| bitrate known | 42452 | 85.7% |
+| language | 46300 | 75.8% |
+| country code | 60931 | 99.7% |
+| state/region | 25763 | 42.2% |
+| coordinates | 22180 | 36.3% |
+| homepage | 52372 | 85.7% |
+| favicon | 41220 | 67.4% |
+| bitrate known | 53774 | 88.0% |
 
 
 ## Volume vs popularity
 
 | Min votes | Stations | With 1+ tags | With 3+ tags | With language |
 |---|---|---|---|---|
-| 0 | 49548 | 54.1% | 24.8% | 75.6% |
-| 1 | 14001 | 64.2% | 31.2% | 73.1% |
-| 5 | 3277 | 66.8% | 32.0% | 71.2% |
-| 10 | 1514 | 67.4% | 32.0% | 70.0% |
-| 50 | 191 | 78.5% | 38.2% | 79.1% |
-| 100 | 64 | 79.7% | 42.2% | 79.7% |
+| 0 | 61118 | 58.8% | 28.7% | 75.8% |
+| 1 | 14891 | 64.4% | 31.5% | 73.3% |
+| 5 | 3635 | 66.7% | 32.2% | 71.3% |
+| 10 | 1712 | 67.4% | 32.4% | 70.4% |
+| 50 | 220 | 75.5% | 37.3% | 80.0% |
+| 100 | 72 | 76.4% | 38.9% | 77.8% |
 
 
 ## Top tags
 
-pop (4041), news (2124), rock (1997), talk (1219), hits (1083), dance (1075), 1980s (1035), oldies (924), entretenimiento (913), jazz (855), 1990s (836), local (807), public radio (762), christian (720), religious (697), electronic (689), classical (664), español (619), top 40 (613), gospel (587), house (585), country (585), classic rock (576), local radio (572), hip hop (566)
+pop (6911), rock (3579), news (2770), hits (1882), 1980s (1880), dance (1731), talk (1640), 1990s (1638), oldies (1573), hip hop (1166), christian (1109), house (1064), jazz (1060), electronic (973), entretenimiento (912), local radio (892), charts (881), public radio (879), religious (853), country (817), local (810), schlager (779), 1970s (778), community radio (770), gospel (758)
 
 
 ## Top languages
 
-english (14034), spanish (6278), german (3669), french (2433), portuguese (1923), chinese (1730), italian (853), dutch (727), russian (704), greek (629)
+english (14943), spanish (8051), german (7629), french (3121), portuguese (2011), chinese (1734), italian (1101), russian (755), dutch (746), greek (671)
 
 
 ## Top countries
 
-US (9979), DE (4182), BR (2551), FR (2123), GB (1782), CN (1708), MX (1556), ES (1450), GR (1289), CO (1251), CA (1227), RU (1156), AR (1055), IT (996), NL (894)
+DE (10248), US (10080), FR (2725), BR (2602), ES (1867), CO (1843), GB (1813), CN (1708), MX (1587), GR (1328), CA (1322), IT (1281), RU (1197), AR (1074), NL (923)
 
 
 ## Codecs
 
-MP3 (33705), AAC (8480), AAC+ (6307), AAC,H.264 (557), OGG (256), UNKNOWN (216), UNKNOWN,H.264 (12), FLV (10)
+MP3 (43949), AAC (9208), AAC+ (6853), AAC,H.264 (590), OGG (273), UNKNOWN (217), UNKNOWN,H.264 (12), FLV (11)
 
 
-HLS streams (need hls.js in Chrome/Firefox): 3919 (7.9%)
+HLS streams (need hls.js in Chrome/Firefox): 4043 (6.6%)
